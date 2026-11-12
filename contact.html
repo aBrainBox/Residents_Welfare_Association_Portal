@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact RWA Office &amp; Resident Enquiry | The Aurelia Crest Portal</title>
+  <meta name="description" content="Contact The Aurelia Crest Residents Welfare Association (RWA) Secretariat, view emergency intercom numbers, or submit an online resident enquiry.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="rwa-topbar d-none d-lg-block">
+    <div class="container d-flex align-items-center justify-content-between">
+      <div class="d-flex align-items-center gap-4">
+        <span><span class="status-dot me-2"></span><strong>RWA Helpdesk SLA:</strong> Urgent MEP Tickets Addressed Within 60 Mins</span>
+        <span class="text-white-50">|</span>
+        <span><i class="bi bi-telephone text-warning me-1"></i>24/7 Gate Control: <a href="tel:+918041208800" class="fw-semibold">+91 80 4120 8800 (Ext. 100)</a></span>
+      </div>
+      <div class="d-flex align-items-center gap-3">
+        <span><i class="bi bi-clock me-1"></i>Office Hours: Mon–Sat, 09:30 AM – 06:00 PM</span>
+        <span class="text-white-50">|</span>
+        <a href="mailto:helpdesk@aureliacrest-rwa.org">helpdesk@aureliacrest-rwa.org</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mandatory Sticky Navbar -->
+  <header class="rwa-navbar">
+    <div class="container">
+      <nav class="navbar navbar-expand-xl p-0" aria-label="Main Navigation">
+        <a class="navbar-brand-wrap" href="index.html">
+          <div class="brand-crest">AC</div>
+          <div>
+            <span class="brand-text-main">The Aurelia Crest</span>
+            <span class="brand-text-sub">Residents Welfare Association</span>
+          </div>
+        </a>
+
+        <div class="d-flex align-items-center gap-2 d-xl-none">
+          <button type="button" class="theme-toggle-btn" data-theme-toggle aria-label="Toggle theme">
+            <i class="bi bi-moon-stars-fill"></i>
+          </button>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#rwaMainNavbar" aria-controls="rwaMainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-list fs-4"></i>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse" id="rwaMainNavbar">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="homeDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Home
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="homeDropdown">
+                <li>
+                  <a class="dropdown-item" href="index.html">
+                    <span>Home 1 — Community Portal</span>
+                    <span class="dropdown-badge">Default</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="home-2.html">
+                    <span>Home 2 — Architectural Edition</span>
+                    <span class="dropdown-badge">Editorial</span>
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="facilities.html">Facilities</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="events.html">Events</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="contact.html">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="login.html">Login</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="signup.html">Sign Up</a>
+            </li>
+          </ul>
+
+          <div class="navbar-actions">
+            <button type="button" class="theme-toggle-btn d-none d-xl-inline-flex" data-theme-toggle aria-label="Toggle color theme">
+              <i class="bi bi-moon-stars-fill"></i>
+            </button>
+            <a href="#enquiry-form" class="btn-rwa-primary btn-sm-rwa">
+              <i class="bi bi-chat-left-text"></i>
+              <span>Resident Enquiry</span>
+            </a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Hero Banner -->
+    <section class="page-hero-banner">
+      <div class="container">
+        <ul class="breadcrumb-rwa">
+          <li><a href="index.html">Home</a></li>
+          <li><i class="bi bi-chevron-right small"></i></li>
+          <li>Contact &amp; Resident Helpdesk</li>
+        </ul>
+        <h1 class="gsap-hero-fade">Contact the RWA Secretariat &amp; Estate Helpdesk</h1>
+        <p class="gsap-hero-fade">
+          Reach our on-site management office, 24/7 security control room, or submit a resident service enquiry online.
+        </p>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         1. OFFICE CONTACT CARDS & RESIDENT ENQUIRY FORM
+         ==================================================================== -->
+    <section id="enquiry-form" class="section-padding">
+      <div class="container">
+        <div class="row g-5">
+          <!-- Left Column: Association Office Details & Social Links -->
+          <div class="col-lg-5">
+            <span class="section-eyebrow"><i class="bi bi-building-check"></i> Association Office Directory</span>
+            <h2 class="section-title mb-3">RWA Management Office</h2>
+            <p class="mb-4">
+              Walk in for move-in/move-out clearances, RFID vehicle stickers, Clubhouse hall reservations, or maintenance billing queries.
+            </p>
+
+            <div class="d-flex flex-column gap-3 mb-4">
+              <!-- Office Address -->
+              <div class="p-3 rounded-3 bg-surface border d-flex gap-3">
+                <div class="pillar-icon mb-0 flex-shrink-0"><i class="bi bi-geo-alt-fill"></i></div>
+                <div>
+                  <h6 class="mb-1">Association Office Address</h6>
+                  <p class="small mb-2">
+                    The Aurelia Crest RWA Secretariat, Clubhouse Level G, Sector 42, Whitefield Boulevard, Bengaluru, Karnataka – 560066
+                  </p>
+                  <button type="button" id="copyOfficeAddressBtn" class="btn-rwa-outline btn-sm-rwa py-1 px-2" style="font-size: 0.76rem;">
+                    <i class="bi bi-clipboard me-1"></i>Copy Address
+                  </button>
+                </div>
+              </div>
+
+              <!-- Office Phone Numbers -->
+              <div class="p-3 rounded-3 bg-surface border d-flex gap-3">
+                <div class="pillar-icon mb-0 flex-shrink-0"><i class="bi bi-telephone-fill"></i></div>
+                <div>
+                  <h6 class="mb-1">Office Phone &amp; Intercom Extensions</h6>
+                  <p class="small mb-1">
+                    <strong>RWA Secretariat:</strong> <a href="tel:+918041208810">+91 80 4120 8810</a> (Intercom Ext. 201)
+                  </p>
+                  <p class="small mb-0">
+                    <strong>Chief Estate Manager:</strong> <a href="tel:+918041208812">+91 80 4120 8812</a> (Intercom Ext. 202)
+                  </p>
+                </div>
+              </div>
+
+              <!-- Email Addresses -->
+              <div class="p-3 rounded-3 bg-surface border d-flex gap-3">
+                <div class="pillar-icon mb-0 flex-shrink-0"><i class="bi bi-envelope-check-fill"></i></div>
+                <div>
+                  <h6 class="mb-1">Official Email Addresses</h6>
+                  <p class="small mb-1">
+                    <strong>Resident Helpdesk:</strong> <a href="mailto:helpdesk@aureliacrest-rwa.org">helpdesk@aureliacrest-rwa.org</a>
+                  </p>
+                  <p class="small mb-0">
+                    <strong>RWA Secretary:</strong> <a href="mailto:secretariat@aureliacrest-rwa.org">secretariat@aureliacrest-rwa.org</a>
+                  </p>
+                </div>
+              </div>
+
+              <!-- Office Operating Hours -->
+              <div class="p-3 rounded-3 bg-surface border d-flex gap-3">
+                <div class="pillar-icon mb-0 flex-shrink-0"><i class="bi bi-clock-fill"></i></div>
+                <div>
+                  <h6 class="mb-1">Office Operating Hours</h6>
+                  <p class="small mb-1"><strong>Monday – Saturday:</strong> 09:30 AM – 06:00 PM (Lunch: 01:30 – 02:15 PM)</p>
+                  <p class="small mb-0"><strong>Committee Open Hour:</strong> Every Saturday, 11:00 AM – 01:00 PM</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social & Community Channels -->
+            <div class="p-3 rounded-3 bg-surface-alt border">
+              <h6 class="small text-uppercase fw-bold text-muted mb-2">Official Community Channels</h6>
+              <div class="d-flex flex-wrap gap-2">
+                <a href="https://whatsapp.com" target="_blank" rel="noopener noreferrer" class="btn-rwa-outline btn-sm-rwa">
+                  <i class="bi bi-whatsapp text-success"></i>
+                  <span>Broadcast Channel</span>
+                </a>
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="btn-rwa-outline btn-sm-rwa">
+                  <i class="bi bi-instagram text-danger"></i>
+                  <span>@AureliaCrestLife</span>
+                </a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="btn-rwa-outline btn-sm-rwa">
+                  <i class="bi bi-linkedin text-primary"></i>
+                  <span>RWA Page</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Resident Enquiry Form -->
+          <div class="col-lg-7">
+            <div class="auth-form-card">
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+                <div>
+                  <span class="badge-rwa badge-guidelines mb-1">Online Resident Desk</span>
+                  <h3 class="fs-3 mb-0">Submit a Resident Enquiry</h3>
+                </div>
+                <span class="font-mono-code text-muted">Frontend Demo Form</span>
+              </div>
+              <p class="small mb-4">
+                Use this form to log maintenance tickets, facility booking requests, security feedback, or general suggestions. All fields marked with <span class="text-danger">*</span> are required.
+              </p>
+
+              <form id="residentEnquiryForm" novalidate>
+                <div class="row g-3">
+                  <!-- Full Name -->
+                  <div class="col-md-6">
+                    <label for="enqFullName" class="form-label-rwa">Full Name <span class="text-danger">*</span></label>
+                    <input type="text" id="enqFullName" class="form-control-rwa" placeholder="e.g. Rohan Deshmukh" required>
+                  </div>
+
+                  <!-- Email Address -->
+                  <div class="col-md-6">
+                    <label for="enqEmail" class="form-label-rwa">Email Address <span class="text-danger">*</span></label>
+                    <input type="email" id="enqEmail" class="form-control-rwa" placeholder="rohan.d@example.com" required>
+                  </div>
+
+                  <!-- Mobile Number -->
+                  <div class="col-md-6">
+                    <label for="enqMobile" class="form-label-rwa">Mobile Number <span class="text-danger">*</span></label>
+                    <input type="tel" id="enqMobile" class="form-control-rwa" placeholder="+91 98450 12345" required>
+                  </div>
+
+                  <!-- Apartment / Flat Number -->
+                  <div class="col-md-6">
+                    <label for="enqFlatNo" class="form-label-rwa">Apartment / Flat Number <span class="text-danger">*</span></label>
+                    <input type="text" id="enqFlatNo" class="form-control-rwa" placeholder="e.g. Tower B - 904 or Villa 09" required>
+                  </div>
+
+                  <!-- Enquiry Category -->
+                  <div class="col-md-6">
+                    <label for="enqCategory" class="form-label-rwa">Enquiry Category <span class="text-danger">*</span></label>
+                    <select id="enqCategory" class="form-select-rwa" required>
+                      <option value="" selected disabled>Select category...</option>
+                      <option value="Maintenance">Maintenance</option>
+                      <option value="Facilities">Facilities</option>
+                      <option value="Security">Security</option>
+                      <option value="Events">Events</option>
+                      <option value="General Enquiry">General Enquiry</option>
+                      <option value="Other">Other</option>
+                    </select>
+                  </div>
+
+                  <!-- Subject -->
+                  <div class="col-md-6">
+                    <label for="enqSubject" class="form-label-rwa">Subject <span class="text-danger">*</span></label>
+                    <input type="text" id="enqSubject" class="form-control-rwa" placeholder="Brief summary of your request" required>
+                  </div>
+
+                  <!-- Message -->
+                  <div class="col-12">
+                    <label for="enqMessage" class="form-label-rwa">Message / Detailed Description <span class="text-danger">*</span></label>
+                    <textarea id="enqMessage" rows="4" class="form-control-rwa" placeholder="Please include preferred inspection timing or specific location details..." required></textarea>
+                  </div>
+
+                  <div class="col-12">
+                    <button type="submit" class="btn-rwa-primary w-100 py-3">
+                      <i class="bi bi-send-check-fill"></i>
+                      <span>Submit Enquiry</span>
+                    </button>
+                  </div>
+                </div>
+              </form>
+
+              <!-- Validation & Submission Feedback Container -->
+              <div id="enquiryFormFeedback" class="mt-3 d-none"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         2. 24/7 EMERGENCY CONTACT DIRECTORY (EDITABLE PLACEHOLDERS)
+         ==================================================================== -->
+    <section class="section-padding bg-surface-alt border-top border-bottom">
+      <div class="container">
+        <div class="row align-items-end justify-content-between mb-4 g-3">
+          <div class="col-lg-8">
+            <span class="section-eyebrow eyebrow-gold"><i class="bi bi-exclamation-diamond-fill"></i> 24/7 Rapid Response</span>
+            <h2 class="section-title mb-1">Emergency &amp; Essential Contact Information</h2>
+            <p class="section-subtitle mb-0">
+              Keep these direct numbers and intercom extensions handy for urgent assistance. (Editable sample placeholders)
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3">
+            <div class="notice-card notice-urgent">
+              <div>
+                <span class="badge-rwa badge-urgent mb-2">Intercom Ext. 100</span>
+                <h5>Main Security Control Room</h5>
+                <p class="small mb-3">24/7 perimeter security, gate pass verification, fire alarm monitoring &amp; night patrol dispatch.</p>
+              </div>
+              <a href="tel:+918041208800" class="btn-rwa-primary btn-sm-rwa w-100">
+                <i class="bi bi-telephone-outbound"></i>
+                <span>+91 80 4120 8800</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <div class="notice-card notice-important">
+              <div>
+                <span class="badge-rwa badge-maintenance mb-2">Intercom Ext. 401</span>
+                <h5>24/7 MEP &amp; Lift Emergency</h5>
+                <p class="small mb-3">Urgent plumbing leaks, electrical tripping, DG backup queries, and elevator rescue assistance.</p>
+              </div>
+              <a href="tel:+918041208802" class="btn-rwa-primary btn-sm-rwa w-100">
+                <i class="bi bi-telephone-outbound"></i>
+                <span>+91 80 4120 8802</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <div class="notice-card notice-standard">
+              <div>
+                <span class="badge-rwa badge-security mb-2">1.2 km • 24/7 Tie-Up</span>
+                <h5>Medical &amp; Ambulance Desk</h5>
+                <p class="small mb-3">Priority ambulance corridor at North Gate &amp; AED defibrillators available with Lobby Marshals.</p>
+              </div>
+              <a href="tel:108" class="btn-rwa-primary btn-sm-rwa w-100">
+                <i class="bi bi-hospital"></i>
+                <span>Dial 108 / +91 80 2222 1111</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <div class="notice-card notice-standard">
+              <div>
+                <span class="badge-rwa badge-guidelines mb-2">Civic Emergency</span>
+                <h5>Fire Station &amp; Police Patrol</h5>
+                <p class="small mb-3">Whitefield Fire Tender Station (2.4 km) &amp; Sector-42 Hoysala Beat Patrol Control Room.</p>
+              </div>
+              <a href="tel:112" class="btn-rwa-primary btn-sm-rwa w-100">
+                <i class="bi bi-shield-fill-exclamation"></i>
+                <span>Emergency Helpline 112</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. LOCATION & CAMPUS MAP SECTION
+         ==================================================================== -->
+    <section id="map-section" class="section-padding">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-5">
+            <span class="section-eyebrow"><i class="bi bi-pin-map-fill"></i> Location &amp; Directions</span>
+            <h2 class="section-title mb-3">Getting to The Aurelia Crest</h2>
+            <p>
+              Conveniently located off Whitefield Boulevard in Sector 42, 600 meters from the Nallurahalli Metro Station and 1.2 km from Manipal Hospital.
+            </p>
+            <ul class="list-unstyled d-flex flex-column gap-2 small mb-4">
+              <li><i class="bi bi-train-front text-teal me-2"></i><strong>Nearest Metro:</strong> Nallurahalli Purple Line Station (600m / 7-min walk)</li>
+              <li><i class="bi bi-signpost-split text-teal me-2"></i><strong>Main Resident &amp; Visitor Entry:</strong> North Boulevard Gate (Gate 1)</li>
+              <li><i class="bi bi-truck text-teal me-2"></i><strong>Service &amp; Moving Trucks:</strong> East Service Gate (Gate 2 • 09 AM – 06 PM)</li>
+            </ul>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="https://www.google.com/maps/search/?api=1&query=Whitefield+Bengaluru" target="_blank" rel="noopener noreferrer" class="btn-rwa-primary">
+                <i class="bi bi-geo-alt"></i>
+                <span>Open in Google Maps</span>
+              </a>
+              <a href="https://www.openstreetmap.org/#map=14/12.9698/77.7499" target="_blank" rel="noopener noreferrer" class="btn-rwa-outline">
+                <i class="bi bi-compass"></i>
+                <span>Get Driving Directions</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="rounded-4 overflow-hidden border shadow-xs bg-surface p-2">
+              <iframe
+                title="The Aurelia Crest Campus Location Map"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=77.7350%2C12.9580%2C77.7650%2C12.9820&amp;layer=mapnik&amp;marker=12.9698%2C77.7499"
+                style="width: 100%; height: 380px; border: 0; border-radius: 12px;"
+                loading="lazy">
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Consistent Footer -->
+  <footer class="rwa-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <div class="brand-crest">AC</div>
+            <div>
+              <span class="brand-text-main text-white">The Aurelia Crest</span>
+              <span class="brand-text-sub text-white-50">Residents Welfare Association</span>
+            </div>
+          </div>
+          <p class="mb-3">
+            Registered under the Karnataka Societies Registration Act (Reg. No. BLR-S42-2019). Dedicated to transparent governance, sustainable living, and community welfare across 420 residences.
+          </p>
+          <div class="d-flex align-items-center gap-2">
+            <a href="#enquiry-form" class="social-icon-btn" aria-label="Community WhatsApp Channel"><i class="bi bi-whatsapp"></i></a>
+            <a href="events.html" class="social-icon-btn" aria-label="Community Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="about.html" class="social-icon-btn" aria-label="Community LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="mailto:helpdesk@aureliacrest-rwa.org" class="social-icon-btn" aria-label="Email RWA Office"><i class="bi bi-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <h5>Portal Navigation</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Home 1 (Classic)</a></li>
+            <li><a href="home-2.html">Home 2 (Editorial)</a></li>
+            <li><a href="facilities.html">Facilities Showcase</a></li>
+            <li><a href="events.html">Community Events</a></li>
+            <li><a href="about.html">About &amp; Committee</a></li>
+            <li><a href="contact.html">Contact &amp; Enquiry</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <h5>Resident Services</h5>
+          <ul class="footer-links">
+            <li><a href="index.html#community-notices">Notices &amp; Circulars</a></li>
+            <li><a href="facilities.html#clubhouse">Clubhouse &amp; Banquet Hall</a></li>
+            <li><a href="facilities.html#sports">Sports &amp; Pool Timings</a></li>
+            <li><a href="#enquiry-form">Maintenance Enquiry</a></li>
+            <li><a href="login.html">Resident Portal Login</a></li>
+            <li><a href="signup.html">New Resident Registration</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4 col-lg-3">
+          <h5>RWA Secretariat</h5>
+          <p class="small mb-2">
+            <i class="bi bi-geo-alt text-warning me-2"></i>Clubhouse Level G, The Aurelia Crest, Sector 42, Whitefield Boulevard, Bengaluru – 560066
+          </p>
+          <p class="small mb-2">
+            <i class="bi bi-telephone text-warning me-2"></i><a href="tel:+918041208810" class="text-white-50">+91 80 4120 8810</a>
+          </p>
+          <p class="small mb-3">
+            <i class="bi bi-envelope text-warning me-2"></i><a href="mailto:helpdesk@aureliacrest-rwa.org" class="text-white-50">helpdesk@aureliacrest-rwa.org</a>
+          </p>
+          <a href="#map-section" class="btn-rwa-light-outline btn-sm-rwa">
+            <i class="bi bi-map"></i>
+            <span>View Campus Map</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
+        <div>© 2026 The Aurelia Crest Residents Welfare Association. All rights reserved. (Editable Commercial Template)</div>
+        <div class="d-flex gap-3">
+          <a href="about.html#governance" class="text-white-50">Community Bylaws</a>
+          <a href="contact.html" class="text-white-50">Emergency Directory</a>
+          <a href="login.html" class="text-white-50">Resident Login</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button type="button" id="backToTopBtn" class="back-to-top-btn" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

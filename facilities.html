@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Residential Facilities &amp; Amenities | The Aurelia Crest RWA Portal</title>
+  <meta name="description" content="Explore all 10 residential facilities at The Aurelia Crest including the Clubhouse, Swimming Pool, Fitness Center, Community Hall, Sports Courts, Gardens, and EV Parking.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="rwa-topbar d-none d-lg-block">
+    <div class="container d-flex align-items-center justify-content-between">
+      <div class="d-flex align-items-center gap-4">
+        <span><span class="status-dot me-2"></span><strong>Clubhouse &amp; Sports Desk:</strong> Open Today 06:00 AM – 10:30 PM</span>
+        <span class="text-white-50">|</span>
+        <span><i class="bi bi-telephone text-warning me-1"></i>Clubhouse Concierge: <a href="tel:+918041208825" class="fw-semibold">+91 80 4120 8825 (Ext. 305)</a></span>
+      </div>
+      <div class="d-flex align-items-center gap-3">
+        <span><i class="bi bi-calendar-check me-1"></i>Hall Bookings Open 90 Days in Advance</span>
+        <span class="text-white-50">|</span>
+        <a href="mailto:clubhouse@aureliacrest-rwa.org">clubhouse@aureliacrest-rwa.org</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mandatory Sticky Navbar -->
+  <header class="rwa-navbar">
+    <div class="container">
+      <nav class="navbar navbar-expand-xl p-0" aria-label="Main Navigation">
+        <a class="navbar-brand-wrap" href="index.html">
+          <div class="brand-crest">AC</div>
+          <div>
+            <span class="brand-text-main">The Aurelia Crest</span>
+            <span class="brand-text-sub">Residents Welfare Association</span>
+          </div>
+        </a>
+
+        <div class="d-flex align-items-center gap-2 d-xl-none">
+          <button type="button" class="theme-toggle-btn" data-theme-toggle aria-label="Toggle theme">
+            <i class="bi bi-moon-stars-fill"></i>
+          </button>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#rwaMainNavbar" aria-controls="rwaMainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-list fs-4"></i>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse" id="rwaMainNavbar">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="homeDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Home
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="homeDropdown">
+                <li>
+                  <a class="dropdown-item" href="index.html">
+                    <span>Home 1 — Community Portal</span>
+                    <span class="dropdown-badge">Default</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="home-2.html">
+                    <span>Home 2 — Architectural Edition</span>
+                    <span class="dropdown-badge">Editorial</span>
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="facilities.html">Facilities</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="events.html">Events</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="login.html">Login</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="signup.html">Sign Up</a>
+            </li>
+          </ul>
+
+          <div class="navbar-actions">
+            <button type="button" class="theme-toggle-btn d-none d-xl-inline-flex" data-theme-toggle aria-label="Toggle color theme">
+              <i class="bi bi-moon-stars-fill"></i>
+            </button>
+            <a href="contact.html#enquiry-form" class="btn-rwa-primary btn-sm-rwa">
+              <i class="bi bi-chat-left-text"></i>
+              <span>Resident Enquiry</span>
+            </a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Hero Banner -->
+    <section class="page-hero-banner">
+      <div class="container">
+        <ul class="breadcrumb-rwa">
+          <li><a href="index.html">Home</a></li>
+          <li><i class="bi bi-chevron-right small"></i></li>
+          <li>Community Facilities &amp; Amenities</li>
+        </ul>
+        <h1 class="gsap-hero-fade">Residential Amenities &amp; Recreation Showcase</h1>
+        <p class="gsap-hero-fade">
+          Thoughtfully curated leisure, wellness, sports, and community spaces managed by The Aurelia Crest RWA. All timings and booking policies below use editable sample data.
+        </p>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         1. LARGE EDITORIAL FEATURED AMENITY SHOWCASES
+         ==================================================================== -->
+    <section id="clubhouse" class="section-padding pb-4">
+      <div class="container">
+        <div class="mb-4">
+          <span class="section-eyebrow eyebrow-gold"><i class="bi bi-gem"></i> Signature Community Spaces</span>
+          <h2 class="section-title mb-1">Flagship Clubhouse &amp; Banquet Infrastructure</h2>
+          <p class="section-subtitle mb-0">
+            Designed as an extension of your living room—combining quiet productivity zones with celebratory banquet halls.
+          </p>
+        </div>
+
+        <!-- Editorial Showcase 1: Clubhouse -->
+        <div class="facility-editorial-row mb-4">
+          <div class="row g-0">
+            <div class="col-lg-6">
+              <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=85" alt="The Aurelia Pavilion Clubhouse" class="facility-editorial-img">
+            </div>
+            <div class="col-lg-6 p-4 p-xl-5 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+                  <span class="badge-rwa badge-events">01 • Flagship Amenity</span>
+                  <span class="font-mono-code text-muted"><i class="bi bi-clock me-1"></i>06:00 AM – 10:30 PM Daily</span>
+                </div>
+                <h3 class="fs-2 mb-2">Clubhouse — The Aurelia Pavilion</h3>
+                <p class="mb-3">
+                  Spanning 28,000 sq. ft. across three architectural levels, The Aurelia Pavilion features a double-height lounge lobby, a 2,400-book community library, soundproof co-working suites, and an artisanal weekend coffee kiosk.
+                </p>
+
+                <div class="row g-2 p-3 rounded bg-surface-alt border mb-3 small">
+                  <div class="col-sm-6">
+                    <span class="text-muted d-block">Access &amp; Usage:</span>
+                    <strong>Resident Smart Card / Biometric</strong>
+                  </div>
+                  <div class="col-sm-6">
+                    <span class="text-muted d-block">Booking Policy:</span>
+                    <strong>Reading Lounge Free • Pods via Desk</strong>
+                  </div>
+                </div>
+
+                <div class="facility-feature-list mb-3">
+                  <span class="facility-feature-tag">High-Speed Wi-Fi Lounge</span>
+                  <span class="facility-feature-tag">4 Soundproof Co-Working Pods</span>
+                  <span class="facility-feature-tag">2,400-Book Library</span>
+                  <span class="facility-feature-tag">Wheelchair Accessible Lift</span>
+                </div>
+              </div>
+
+              <div class="d-flex flex-wrap gap-2">
+                <button type="button" class="btn-rwa-primary btn-sm-rwa" data-facility-id="fac-clubhouse">
+                  <i class="bi bi-calendar2-check"></i>
+                  <span>View Rules &amp; Request Slot</span>
+                </button>
+                <a href="contact.html#enquiry-form" class="btn-rwa-outline btn-sm-rwa">Enquire at Clubhouse Desk</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Editorial Showcase 2: Community Hall -->
+        <div class="facility-editorial-row">
+          <div class="row g-0 flex-lg-row-reverse">
+            <div class="col-lg-6">
+              <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1200&q=85" alt="Grand Sapphire Community Hall" class="facility-editorial-img">
+            </div>
+            <div class="col-lg-6 p-4 p-xl-5 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+                  <span class="badge-rwa badge-guidelines">02 • Celebrations &amp; Townhalls</span>
+                  <span class="font-mono-code text-muted"><i class="bi bi-clock me-1"></i>09:00 AM – 10:30 PM (Prior Booking)</span>
+                </div>
+                <h3 class="fs-2 mb-2">Community Hall — Grand Sapphire Banquet</h3>
+                <p class="mb-3">
+                  An acoustic-treated multipurpose banquet venue with an attached pre-function lawn, separate service catering pantry, two green rooms, and Bose stage audio for resident family functions and General Body Meetings.
+                </p>
+
+                <div class="row g-2 p-3 rounded bg-surface-alt border mb-3 small">
+                  <div class="col-sm-6">
+                    <span class="text-muted d-block">Seating &amp; Usage:</span>
+                    <strong>Up to 220 Guests (Theatre / Banquet)</strong>
+                  </div>
+                  <div class="col-sm-6">
+                    <span class="text-muted d-block">Booking Information:</span>
+                    <strong>Bookable 90 Days Ahead at RWA Office</strong>
+                  </div>
+                </div>
+
+                <div class="facility-feature-list mb-3">
+                  <span class="facility-feature-tag">220-Guest Capacity</span>
+                  <span class="facility-feature-tag">Attached Pre-Function Lawn</span>
+                  <span class="facility-feature-tag">Commercial Catering Pantry</span>
+                  <span class="facility-feature-tag">100% DG Power Backup</span>
+                </div>
+              </div>
+
+              <div class="d-flex flex-wrap gap-2">
+                <button type="button" class="btn-rwa-primary btn-sm-rwa" data-facility-id="fac-hall">
+                  <i class="bi bi-calendar2-plus"></i>
+                  <span>Check Hall Tariff &amp; Request Date</span>
+                </button>
+                <a href="contact.html#enquiry-form" class="btn-rwa-outline btn-sm-rwa">Contact Secretariat</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         2. COMPLETE 10-FACILITY INTERACTIVE DIRECTORY GRID
+         ==================================================================== -->
+    <section id="sports" class="section-padding">
+      <div class="container">
+        <div class="row align-items-end justify-content-between mb-4 g-3">
+          <div class="col-lg-7">
+            <span class="section-eyebrow"><i class="bi bi-grid-3x3-gap-fill"></i> All 10 Residential Amenities</span>
+            <h2 class="section-title mb-1">Complete Facilities Directory &amp; Operating Hours</h2>
+            <p class="section-subtitle mb-0">
+              Filter by category to inspect operating hours, key features, resident access rules, and slot booking policies.
+            </p>
+          </div>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div class="filter-bar-wrap">
+          <div class="filter-pills" role="group" aria-label="Filter facilities by category">
+            <button type="button" class="filter-pill-btn active" data-facility-filter="all">All 10 Facilities</button>
+            <button type="button" class="filter-pill-btn" data-facility-filter="Social & Lounge">Social &amp; Lounge</button>
+            <button type="button" class="filter-pill-btn" data-facility-filter="Wellness & Aquatics">Wellness &amp; Aquatics</button>
+            <button type="button" class="filter-pill-btn" data-facility-filter="Sports & Recreation">Sports &amp; Recreation</button>
+            <button type="button" class="filter-pill-btn" data-facility-filter="Outdoors & Play">Outdoors, Gardens &amp; Track</button>
+            <button type="button" class="filter-pill-btn" data-facility-filter="Infrastructure & Utility">Parking &amp; EV Bays</button>
+          </div>
+        </div>
+
+        <!-- 10 Facilities Grid -->
+        <div class="row g-4">
+          <!-- 1. Clubhouse -->
+          <div class="col-md-6 col-lg-4" data-facility-category="Social & Lounge">
+            <div class="facility-card">
+              <div class="facility-img-wrap">
+                <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80" alt="Clubhouse" loading="lazy">
+                <span class="facility-access-pill">Resident Smart Card</span>
+                <span class="facility-hours-pill"><i class="bi bi-clock me-1"></i>06:00 AM – 10:30 PM</span>
+              </div>
+              <div class="facility-body">
+                <div>
+                  <span class="badge-rwa badge-events mb-2">Social &amp; Lounge</span>
+                  <h4>1. Clubhouse (Aurelia Pavilion)</h4>
+                  <p class="small mb-2">Three-level community hub with reading library, soundproof co-working pods, and weekend café lounge.</p>
+                  <div class="p-2 rounded bg-surface-alt border small mb-2">
+                    <div><strong>Usage:</strong> Complimentary for residents; up to 4 signed-in guests per flat.</div>
+                    <div><strong>Booking:</strong> Co-working pods reservable in 2-hour blocks.</div>
+                  </div>
+                  <div class="facility-feature-list">
+                    <span class="facility-feature-tag">Wi-Fi Lounge</span>
+                    <span class="facility-feature-tag">2,400-Book Library</span>
+                    <span class="facility-feature-tag">Co-Working Pods</span>
+                  </div>
+                </div>
+                <button type="button" class="btn-rwa-primary btn-sm-rwa w-100" data-facility-id="fac-clubhouse">
+                  <span>View Rules &amp; Request Slot</span>
+                  <i class="bi bi-arrow-up-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. Swimming Pool -->
+          <div class="col-md-6 col-lg-4" data-facility-category="Wellness & Aquatics">
+            <div class="facility-card">
+              <div class="facility-img-wrap">
+                <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=800&q=80" alt="Swimming Pool" loading="lazy">
+                <span class="facility-access-pill">Lifeguard Supervised</span>
+                <span class="facility-hours-pill"><i class="bi bi-clock me-1"></i>06:00–10:00 AM &amp; 04:00–09:00 PM</span>
+              </div>
+              <div class="facility-body">
+                <div>
+                  <span class="badge-rwa badge-security mb-2">Wellness &amp; Aquatics</span>
+                  <h4>2. Swimming Pool</h4>
+                  <p class="small mb-2">25-meter ozone-filtrated temperature-controlled lap pool with heated toddler splash pool and sun deck.</p>
+                  <div class="p-2 rounded bg-surface-alt border small mb-2">
+                    <div><strong>Usage:</strong> Nylon/lycra swimwear &amp; shower cap mandatory. Mon closed for backwash.</div>
+                    <div><strong>Access:</strong> Included in resident membership; ladies-only slot 5–6 PM.</div>
+                  </div>
+                  <div class="facility-feature-list">
+                    <span class="facility-feature-tag">25m 6-Lane Pool</span>
+                    <span class="facility-feature-tag">Kids' Wading Pool</span>
+                    <span class="facility-feature-tag">Steam &amp; Lockers</span>
+                  </div>
+                </div>
+                <button type="button" class="btn-rwa-primary btn-sm-rwa w-100" data-facility-id="fac-pool">
+                  <span>View Rules &amp; Request Slot</span>
+                  <i class="bi bi-arrow-up-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Fitness Center / Gym -->
+          <div class="col-md-6 col-lg-4" data-facility-category="Wellness & Aquatics">
+            <div class="facility-card">
+              <div class="facility-img-wrap">
+                <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80" alt="Fitness Center and Gym" loading="lazy">
+                <span class="facility-access-pill">Biometric Entry</span>
+                <span class="facility-hours-pill"><i class="bi bi-clock me-1"></i>05:30 AM – 10:30 PM Daily</span>
+              </div>
+              <div class="facility-body">
+                <div>
+                  <span class="badge-rwa badge-security mb-2">Wellness &amp; Aquatics</span>
+                  <h4>3. Fitness Center / Gym</h4>
+                  <p class="small mb-2">Commercial Technogym cardio consoles, Olympic free-weight racks, functional turf, and acoustic Yoga studio.</p>
+                  <div class="p-2 rounded bg-surface-alt border small mb-2">
+                    <div><strong>Usage:</strong> Non-marking indoor training shoes &amp; towel compulsory.</div>
+                    <div><strong>Access:</strong> Residents aged 16+ (14–16 under parental supervision).</div>
+                  </div>
+                  <div class="facility-feature-list">
+                    <span class="facility-feature-tag">Technogym Consoles</span>
+                    <span class="facility-feature-tag">Floor Coaches</span>
+                    <span class="facility-feature-tag">Yoga &amp; Pilates Room</span>
+                  </div>
+                </div>
+                <button type="button" class="btn-rwa-primary btn-sm-rwa w-100" data-facility-id="fac-gym">
+                  <span>View Rules &amp; Request Slot</span>
+                  <i class="bi bi-arrow-up-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. Children's Play Area -->
+          <div class="col-md-6 col-lg-4" data-facility-category="Outdoors & Play">
+            <div class="facility-card">
+              <div class="facility-img-wrap">
+                <img src="https://images.unsplash.com/photo-1566454544259-f4b94c3d758c?auto=format&fit=crop&w=800&q=80" alt="Children's Play Area" loading="lazy">
+                <span class="facility-access-pill">Vehicle-Free Zone</span>
+                <span class="facility-hours-pill"><i class="bi bi-clock me-1"></i>06:30 AM – 08:30 PM Daily</span>
+              </div>
+              <div class="facility-body">
+                <div>
+                  <span class="badge-rwa badge-guidelines mb-2">Outdoors &amp; Play</span>
+                  <h4>4. Children's Play Area</h4>
+                  <p class="small mb-2">Impact-absorbing European EPDM rubberized flooring, climbing walls, slides, swings, and shaded parent pergolas.</p>
+                  <div class="p-2 rounded bg-surface-alt border small mb-2">
+                    <div><strong>Usage:</strong> Age-segregated toddler (2–5 yrs) and junior (6–12 yrs) zones.</div>
+                    <div><strong>Access:</strong> Open to all resident families; monitored by 360° CCTV.</div>
+                  </div>
+                  <div class="facility-feature-list">
+                    <span class="facility-feature-tag">EPDM Safety Turf</span>
+                    <span class="facility-feature-tag">Sanitized Sand Pit</span>
+                    <span class="facility-feature-tag">Parent Seating</span>
+                  </div>
+                </div>
+                <button type="button" class="btn-rwa-primary btn-sm-rwa w-100" data-facility-id="fac-kids">
+                  <span>View Rules &amp; Details</span>
+                  <i class="bi bi-arrow-up-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5. Landscaped Gardens -->
+          <div class="col-md-6 col-lg-4" data-facility-category="Outdoors & Play">
+            <div class="facility-card">
+              <div class="facility-img-wrap">
+                <img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=800&q=80" alt="Landscaped Gardens" loading="lazy">
+                <span class="facility-access-pill">3.2 Acres Open Greens</span>
+                <span class="facility-hours-pill"><i class="bi bi-clock me-1"></i>05:00 AM – 10:30 PM Daily</span>
+              </div>
+              <div class="facility-body">
+                <div>
+                  <span class="badge-rwa badge-guidelines mb-2">Outdoors &amp; Play</span>
+                  <h4>5. Landscaped Gardens</h4>
+                  <p class="small mb-2">Botanical Zen courtyards, senior citizen pebble reflexology path, butterfly flora, and timber gazebos.</p>
+                  <div class="p-2 rounded bg-surface-alt border small mb-2">
+                    <div><strong>Usage:</strong> Ideal for morning meditation, senior walks &amp; quiet reading.</div>
+                    <div><strong>Access:</strong> Open to all residents; irrigated via recycled STP water.</div>
+                  </div>
+                  <div class="facility-feature-list">
+                    <span class="facility-feature-tag">Reflexology Walk</span>
+                    <span class="facility-feature-tag">Timber Gazebos</span>
+                    <span class="facility-feature-tag">Medicinal Herb Beds</span>
+                  </div>
+                </div>
+                <button type="button" class="btn-rwa-primary btn-sm-rwa w-100" data-facility-id="fac-gardens">
+                  <span>View Rules &amp; Details</span>
+                  <i class="bi bi-arrow-up-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 6. Community Hall -->
+          <div class="col-md-6 col-lg-4" data-facility-category="Social & Lounge">
+            <div class="facility-card">
+              <div class="facility-img-wrap">
+                <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=800&q=80" alt="Community Hall" loading="lazy">
+                <span class="facility-access-pill">Advance RWA Booking</span>
+                <span class="facility-hours-pill"><i class="bi bi-clock me-1"></i>09:00 AM – 10:30 PM</span>
+              </div>
+              <div class="facility-body">
+                <div>
+                  <span class="badge-rwa badge-events mb-2">Social &amp; Lounge</span>
+                  <h4>6. Community Hall</h4>
+                  <p class="small mb-2">Grand Sapphire Banquet Hall with 220-guest seating, pre-function lawn, stage lighting, and catering bay.</p>
+                  <div class="p-2 rounded bg-surface-alt border small mb-2">
+                    <div><strong>Usage:</strong> Resident family celebrations, cultural recitals &amp; QGBMs.</div>
+                    <div><strong>Booking:</strong> Sample tariff ₹7,500 / half-day slot at RWA Office.</div>
+                  </div>
+                  <div class="facility-feature-list">
+                    <span class="facility-feature-tag">220-Guest Hall</span>
+                    <span class="facility-feature-tag">Banquet Lawn</span>
+                    <span class="facility-feature-tag">Bose PA System</span>
+                  </div>
+                </div>
+                <button type="button" class="btn-rwa-primary btn-sm-rwa w-100" data-facility-id="fac-hall">
+                  <span>View Tariff &amp; Request Slot</span>
+                  <i class="bi bi-arrow-up-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 7. Indoor Games Room -->
+          <div class="col-md-6 col-lg-4" data-facility-category="Sports & Recreation">
+            <div class="facility-card">
+              <div class="facility-img-wrap">
+                <img src="https://images.unsplash.com/photo-1611996575749-79a3a250f948?auto=format&fit=crop&w=800&q=80" alt="Indoor Games Room" loading="lazy">
+                <span class="facility-access-pill">Desk Sign-In</span>
+                <span class="facility-hours-pill"><i class="bi bi-clock me-1"></i>07:00 AM – 10:00 PM Daily</span>
+              </div>
+              <div class="facility-body">
+                <div>
+                  <span class="badge-rwa badge-maintenance mb-2">Sports &amp; Recreation</span>
+                  <h4>7. Indoor Games Room</h4>
+                  <p class="small mb-2">Air-conditioned recreation lounge with 2 English billiards/snooker tables, 3 Stag TT tables, carrom, and chess pods.</p>
+                  <div class="p-2 rounded bg-surface-alt border small mb-2">
+                    <div><strong>Usage:</strong> 60-minute rotation during peak evening hours (6–9 PM).</div>
+                    <div><strong>Booking:</strong> Racquets, cues &amp; chess clocks issued against Resident ID.</div>
+                  </div>
+                  <div class="facility-feature-list">
+                    <span class="facility-feature-tag">2 Snooker Tables</span>
+                    <span class="facility-feature-tag">3 Stag TT Boards</span>
+                    <span class="facility-feature-tag">Chess &amp; Carrom</span>
+                  </div>
+                </div>
+                <button type="button" class="btn-rwa-primary btn-sm-rwa w-100" data-facility-id="fac-indoor">
+                  <span>View Rules &amp; Request Slot</span>
+                  <i class="bi bi-arrow-up-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 8. Sports Courts -->
+          <div class="col-md-6 col-lg-4" data-facility-category="Sports & Recreation">
+            <div class="facility-card">
+              <div class="facility-img-wrap">
+                <img src="https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?auto=format&fit=crop&w=800&q=80" alt="Sports Courts" loading="lazy">
+                <span class="facility-access-pill">60-Min Slot Booking</span>
+                <span class="facility-hours-pill"><i class="bi bi-clock me-1"></i>06:00 AM – 10:00 PM Daily</span>
+              </div>
+              <div class="facility-body">
+                <div>
+                  <span class="badge-rwa badge-maintenance mb-2">Sports &amp; Recreation</span>
+                  <h4>8. Sports Courts</h4>
+                  <p class="small mb-2">Two indoor maple-wood badminton courts, ITF-grade floodlit outdoor tennis court, and FIBA half-basketball court.</p>
+                  <div class="p-2 rounded bg-surface-alt border small mb-2">
+                    <div><strong>Usage:</strong> Non-marking gum-sole shoes mandatory on wooden courts.</div>
+                    <div><strong>Booking:</strong> Up to 2 slots per flat per week during prime evening hours.</div>
+                  </div>
+                  <div class="facility-feature-list">
+                    <span class="facility-feature-tag">2 Indoor Badminton</span>
+                    <span class="facility-feature-tag">Floodlit Tennis</span>
+                    <span class="facility-feature-tag">Half-Basketball</span>
+                  </div>
+                </div>
+                <button type="button" class="btn-rwa-primary btn-sm-rwa w-100" data-facility-id="fac-courts">
+                  <span>View Rules &amp; Request Slot</span>
+                  <i class="bi bi-arrow-up-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 9. Walking and Jogging Tracks -->
+          <div class="col-md-6 col-lg-4" data-facility-category="Outdoors & Play">
+            <div class="facility-card">
+              <div class="facility-img-wrap">
+                <img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=800&q=80" alt="Walking and Jogging Tracks" loading="lazy">
+                <span class="facility-access-pill">1.4 km Perimeter Loop</span>
+                <span class="facility-hours-pill"><i class="bi bi-clock me-1"></i>05:00 AM – 11:00 PM Daily</span>
+              </div>
+              <div class="facility-body">
+                <div>
+                  <span class="badge-rwa badge-guidelines mb-2">Outdoors &amp; Play</span>
+                  <h4>9. Walking &amp; Jogging Tracks</h4>
+                  <p class="small mb-2">1.4 km tree-lined rubberized jogging loop with 100m distance markers, outdoor calisthenics bars, and kids' cycling lane.</p>
+                  <div class="p-2 rounded bg-surface-alt border small mb-2">
+                    <div><strong>Usage:</strong> Segregated pedestrian/jogger lane and junior cycling track.</div>
+                    <div><strong>Access:</strong> Open to all residents; illuminated by warm-white LED bollards.</div>
+                  </div>
+                  <div class="facility-feature-list">
+                    <span class="facility-feature-tag">1.4 km Loop</span>
+                    <span class="facility-feature-tag">Calisthenics Station</span>
+                    <span class="facility-feature-tag">SOS Call Pillars</span>
+                  </div>
+                </div>
+                <button type="button" class="btn-rwa-primary btn-sm-rwa w-100" data-facility-id="fac-track">
+                  <span>View Rules &amp; Details</span>
+                  <i class="bi bi-arrow-up-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 10. Parking Facilities -->
+          <div class="col-md-6 col-lg-4" data-facility-category="Infrastructure & Utility">
+            <div class="facility-card">
+              <div class="facility-img-wrap">
+                <img src="https://images.unsplash.com/photo-1506521781263-d8422e82f27a?auto=format&fit=crop&w=800&q=80" alt="Parking Facilities and EV Bays" loading="lazy">
+                <span class="facility-access-pill">RFID + Visitor Pass</span>
+                <span class="facility-hours-pill"><i class="bi bi-clock me-1"></i>24/7 Monitored</span>
+              </div>
+              <div class="facility-body">
+                <div>
+                  <span class="badge-rwa badge-urgent mb-2">Infrastructure &amp; Utility</span>
+                  <h4>10. Parking Facilities &amp; EV Bays</h4>
+                  <p class="small mb-2">Two subterranean epoxy-floored parking levels with 16 Smart EV chargers, 45 visitor parking bays, and air-inflation bay.</p>
+                  <div class="p-2 rounded bg-surface-alt border small mb-2">
+                    <div><strong>Usage:</strong> Allotted tower bays for residents; Zone-V for visitor vehicles.</div>
+                    <div><strong>Access:</strong> RFID windshield tag required; EV charging via metered card.</div>
+                  </div>
+                  <div class="facility-feature-list">
+                    <span class="facility-feature-tag">16 EV Charging Bays</span>
+                    <span class="facility-feature-tag">45 Visitor Slots</span>
+                    <span class="facility-feature-tag">Eco Car-Wash Bay</span>
+                  </div>
+                </div>
+                <button type="button" class="btn-rwa-primary btn-sm-rwa w-100" data-facility-id="fac-parking">
+                  <span>View Parking &amp; EV Policy</span>
+                  <i class="bi bi-arrow-up-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. RESIDENT AMENITY ACCESS & BOOKING QUICK REFERENCE TABLE
+         ==================================================================== -->
+    <section class="section-padding bg-surface-alt border-top">
+      <div class="container">
+        <div class="row align-items-center justify-content-between mb-4 g-3">
+          <div class="col-lg-8">
+            <span class="section-eyebrow eyebrow-sage"><i class="bi bi-clipboard2-check"></i> Quick Reference Charter</span>
+            <h2 class="section-title mb-1">Amenity Operating Hours &amp; Guest Policy Summary</h2>
+            <p class="section-subtitle mb-0">
+              Editable sample schedule for residents, tenants, and accompanied guests.
+            </p>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <a href="contact.html#enquiry-form" class="btn-rwa-primary">
+              <i class="bi bi-calendar-plus"></i>
+              <span>Submit Facility Booking Enquiry</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="table-responsive bg-surface rounded-3 border shadow-xs">
+          <table class="table table-hover align-middle mb-0">
+            <thead class="table-light">
+              <tr>
+                <th class="ps-4 py-3">Facility Name</th>
+                <th class="py-3">Sample Operating Hours</th>
+                <th class="py-3">Weekly Maintenance Off</th>
+                <th class="py-3">Booking / Access Requirement</th>
+                <th class="pe-4 py-3 text-end">Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="ps-4 fw-semibold">The Aurelia Pavilion Clubhouse</td>
+                <td>06:00 AM – 10:30 PM</td>
+                <td>Open All 7 Days</td>
+                <td>Resident Smart Card</td>
+                <td class="pe-4 text-end"><button type="button" class="btn-rwa-outline btn-sm-rwa" data-facility-id="fac-clubhouse">Details</button></td>
+              </tr>
+              <tr>
+                <td class="ps-4 fw-semibold">Swimming Pool &amp; Kids' Pool</td>
+                <td>06:00–10:00 AM &amp; 04:00–09:00 PM</td>
+                <td>Mondays (Filtration)</td>
+                <td>Resident ID + Swim Attire</td>
+                <td class="pe-4 text-end"><button type="button" class="btn-rwa-outline btn-sm-rwa" data-facility-id="fac-pool">Details</button></td>
+              </tr>
+              <tr>
+                <td class="ps-4 fw-semibold">Pulse Fitness Center &amp; Yoga</td>
+                <td>05:30 AM – 10:30 PM</td>
+                <td>Open All 7 Days</td>
+                <td>Biometric / Smart Card</td>
+                <td class="pe-4 text-end"><button type="button" class="btn-rwa-outline btn-sm-rwa" data-facility-id="fac-gym">Details</button></td>
+              </tr>
+              <tr>
+                <td class="ps-4 fw-semibold">Grand Sapphire Community Hall</td>
+                <td>09:00 AM – 10:30 PM</td>
+                <td>As per Reservation</td>
+                <td>Advance RWA Office Booking</td>
+                <td class="pe-4 text-end"><button type="button" class="btn-rwa-outline btn-sm-rwa" data-facility-id="fac-hall">Details</button></td>
+              </tr>
+              <tr>
+                <td class="ps-4 fw-semibold">Sports Courts &amp; Indoor Games</td>
+                <td>06:00 AM – 10:00 PM</td>
+                <td>Open All 7 Days</td>
+                <td>60-Minute Slot Sign-In</td>
+                <td class="pe-4 text-end"><button type="button" class="btn-rwa-outline btn-sm-rwa" data-facility-id="fac-courts">Details</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Consistent Footer -->
+  <footer class="rwa-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <div class="brand-crest">AC</div>
+            <div>
+              <span class="brand-text-main text-white">The Aurelia Crest</span>
+              <span class="brand-text-sub text-white-50">Residents Welfare Association</span>
+            </div>
+          </div>
+          <p class="mb-3">
+            Registered under the Karnataka Societies Registration Act (Reg. No. BLR-S42-2019). Dedicated to transparent governance, sustainable living, and community welfare across 420 residences.
+          </p>
+          <div class="d-flex align-items-center gap-2">
+            <a href="contact.html" class="social-icon-btn" aria-label="Community WhatsApp Channel"><i class="bi bi-whatsapp"></i></a>
+            <a href="events.html" class="social-icon-btn" aria-label="Community Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="about.html" class="social-icon-btn" aria-label="Community LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="mailto:helpdesk@aureliacrest-rwa.org" class="social-icon-btn" aria-label="Email RWA Office"><i class="bi bi-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <h5>Portal Navigation</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Home 1 (Classic)</a></li>
+            <li><a href="home-2.html">Home 2 (Editorial)</a></li>
+            <li><a href="facilities.html">Facilities Showcase</a></li>
+            <li><a href="events.html">Community Events</a></li>
+            <li><a href="about.html">About &amp; Committee</a></li>
+            <li><a href="contact.html">Contact &amp; Enquiry</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <h5>Resident Services</h5>
+          <ul class="footer-links">
+            <li><a href="index.html#community-notices">Notices &amp; Circulars</a></li>
+            <li><a href="#clubhouse">Clubhouse &amp; Banquet Hall</a></li>
+            <li><a href="#sports">Sports &amp; Pool Timings</a></li>
+            <li><a href="contact.html#enquiry-form">Maintenance Enquiry</a></li>
+            <li><a href="login.html">Resident Portal Login</a></li>
+            <li><a href="signup.html">New Resident Registration</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4 col-lg-3">
+          <h5>RWA Secretariat</h5>
+          <p class="small mb-2">
+            <i class="bi bi-geo-alt text-warning me-2"></i>Clubhouse Level G, The Aurelia Crest, Sector 42, Whitefield Boulevard, Bengaluru – 560066
+          </p>
+          <p class="small mb-2">
+            <i class="bi bi-telephone text-warning me-2"></i><a href="tel:+918041208810" class="text-white-50">+91 80 4120 8810</a>
+          </p>
+          <p class="small mb-3">
+            <i class="bi bi-envelope text-warning me-2"></i><a href="mailto:helpdesk@aureliacrest-rwa.org" class="text-white-50">helpdesk@aureliacrest-rwa.org</a>
+          </p>
+          <a href="contact.html#map-section" class="btn-rwa-light-outline btn-sm-rwa">
+            <i class="bi bi-map"></i>
+            <span>View Campus Map</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
+        <div>© 2026 The Aurelia Crest Residents Welfare Association. All rights reserved. (Editable Commercial Template)</div>
+        <div class="d-flex gap-3">
+          <a href="about.html#governance" class="text-white-50">Community Bylaws</a>
+          <a href="contact.html" class="text-white-50">Emergency Directory</a>
+          <a href="login.html" class="text-white-50">Resident Login</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button type="button" id="backToTopBtn" class="back-to-top-btn" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- Facility Detail & Slot Enquiry Modal -->
+  <div class="modal fade" id="facilityDetailModal" tabindex="-1" aria-labelledby="modalFacilityName" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content modal-content-rwa">
+        <div class="modal-header modal-header-rwa">
+          <div>
+            <span id="modalFacilityCategory" class="badge-rwa badge-guidelines mb-1">Amenity</span>
+            <h4 id="modalFacilityName" class="mb-0 fs-4">Facility Name</h4>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body modal-body-rwa">
+          <p id="modalFacilityDesc" class="mb-3"></p>
+          <div class="row g-3 p-3 rounded bg-surface-alt border mb-3 small">
+            <div class="col-md-6">
+              <div class="text-muted">Operating Hours (Sample):</div>
+              <div class="fw-semibold" id="modalFacilityHours"></div>
+            </div>
+            <div class="col-md-6">
+              <div class="text-muted">Resident Access Policy:</div>
+              <div class="fw-semibold" id="modalFacilityAccess"></div>
+            </div>
+            <div class="col-12">
+              <div class="text-muted">Booking &amp; Usage Information:</div>
+              <div class="fw-semibold" id="modalFacilityBooking"></div>
+            </div>
+          </div>
+          <h6 class="small text-uppercase fw-bold text-muted mb-2">Key Features</h6>
+          <div id="modalFacilityFeatures" class="facility-feature-list mb-3"></div>
+          <div class="p-3 rounded border mb-3 small">
+            <strong class="d-block mb-1"><i class="bi bi-shield-check text-teal me-1"></i>Resident Etiquette &amp; Rules:</strong>
+            <span id="modalFacilityRules" class="text-muted"></span>
+          </div>
+          <hr>
+          <h6 class="mb-2">Quick Facility Slot / Booking Enquiry (Frontend Demo)</h6>
+          <form id="facilitySlotRequestForm" class="row g-2">
+            <input type="hidden" id="modalFacilitySelectInput" value="">
+            <div class="col-sm-4">
+              <input type="text" id="facReqFlat" class="form-control-rwa form-control-sm" placeholder="Tower & Flat (e.g. B-402)" required>
+            </div>
+            <div class="col-sm-4">
+              <input type="date" class="form-control-rwa form-control-sm" required>
+            </div>
+            <div class="col-sm-4">
+              <button type="submit" class="btn-rwa-primary btn-sm-rwa w-100">Request Slot Info</button>
+            </div>
+          </form>
+          <div id="facilityModalFeedback" class="mt-2 d-none"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

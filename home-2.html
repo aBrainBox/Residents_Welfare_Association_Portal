@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Aurelia Crest | Architectural Edition — RWA Portal Home 2</title>
+  <meta name="description" content="Editorial and architectural homepage edition for The Aurelia Crest Residents Welfare Association (RWA) Portal. Explore the official circular ledger, amenity zones, and community calendar.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Top Community Status Bar -->
+  <div class="rwa-topbar d-none d-lg-block">
+    <div class="container d-flex align-items-center justify-content-between">
+      <div class="d-flex align-items-center gap-4">
+        <span><span class="status-dot me-2"></span><strong>Architectural Edition (Home 2):</strong> Campus Solar Output 1,140 kWh Today</span>
+        <span class="text-white-50">|</span>
+        <span><i class="bi bi-telephone-inbound text-warning me-1"></i>Estate Control Room: <a href="tel:+918041208800" class="fw-semibold">+91 80 4120 8800</a></span>
+      </div>
+      <div class="d-flex align-items-center gap-3">
+        <span><i class="bi bi-file-earmark-check me-1"></i>Q3 Audited Ledger Published</span>
+        <span class="text-white-50">|</span>
+        <a href="mailto:secretariat@aureliacrest-rwa.org">secretariat@aureliacrest-rwa.org</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mandatory Sticky Navbar -->
+  <header class="rwa-navbar">
+    <div class="container">
+      <nav class="navbar navbar-expand-xl p-0" aria-label="Main Navigation">
+        <a class="navbar-brand-wrap" href="index.html">
+          <div class="brand-crest">AC</div>
+          <div>
+            <span class="brand-text-main">The Aurelia Crest</span>
+            <span class="brand-text-sub">Residents Welfare Association</span>
+          </div>
+        </a>
+
+        <div class="d-flex align-items-center gap-2 d-xl-none">
+          <button type="button" class="theme-toggle-btn" data-theme-toggle aria-label="Toggle theme">
+            <i class="bi bi-moon-stars-fill"></i>
+          </button>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#rwaMainNavbar" aria-controls="rwaMainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-list fs-4"></i>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse" id="rwaMainNavbar">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle active" href="#" id="homeDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Home
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="homeDropdown">
+                <li>
+                  <a class="dropdown-item" href="index.html">
+                    <span>Home 1 — Community Portal</span>
+                    <span class="dropdown-badge">Default</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item active" href="home-2.html">
+                    <span>Home 2 — Architectural Edition</span>
+                    <span class="dropdown-badge">Editorial</span>
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="facilities.html">Facilities</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="events.html">Events</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="login.html">Login</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="signup.html">Sign Up</a>
+            </li>
+          </ul>
+
+          <div class="navbar-actions">
+            <button type="button" class="theme-toggle-btn d-none d-xl-inline-flex" data-theme-toggle aria-label="Toggle color theme">
+              <i class="bi bi-moon-stars-fill"></i>
+            </button>
+            <a href="contact.html#enquiry-form" class="btn-rwa-primary btn-sm-rwa">
+              <i class="bi bi-chat-left-text"></i>
+              <span>Resident Enquiry</span>
+            </a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====================================================================
+         1. EDITORIAL ARCHITECTURAL HERO (HOME 2 DISTINCT COMPOSITION)
+         ==================================================================== -->
+    <section class="hero-home2">
+      <div class="container">
+        <!-- Top Architectural Metadata Strip -->
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 pb-3 mb-4 border-bottom">
+          <div class="editorial-kicker mb-0">Aurelia Crest Monograph • Sector 42 Whitefield Boulevard</div>
+          <div class="d-flex flex-wrap align-items-center gap-2">
+            <span class="badge-rwa badge-guidelines">9.5 Acres Low-Density Estate</span>
+            <span class="badge-rwa badge-events">IGBC Gold Certified</span>
+            <span class="font-mono-code text-muted">12.9716° N, 77.5946° E</span>
+          </div>
+        </div>
+
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <h1 class="hero-home2-title gsap-hero-fade">
+              Where Architectural Tranquility Meets <em>Transparent</em> Community Stewardship.
+            </h1>
+            <p class="fs-5 mb-4 gsap-hero-fade">
+              Home to 420 discerning families across six botanical towers and 24 courtyard villas. Managed directly by the elected Aurelia Crest Residents Welfare Association with open-book governance and zero-downtime estate care.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3 mb-4 gsap-hero-fade">
+              <a href="#gazette-board" class="btn-rwa-primary">
+                <i class="bi bi-journal-bookmark-fill"></i>
+                <span>Open Official Circular Ledger</span>
+              </a>
+              <a href="#architectural-amenities" class="btn-rwa-outline">
+                <span>Explore Amenity Zones</span>
+                <i class="bi bi-arrow-down-right"></i>
+              </a>
+            </div>
+
+            <!-- Residential Tower Quick Directory Strip -->
+            <div class="p-3 rounded-3 bg-surface border gsap-hero-fade">
+              <div class="d-flex align-items-center justify-content-between mb-2">
+                <span class="small fw-bold text-uppercase letter-spacing-1 text-muted">Residential Wings &amp; Intercom Codes</span>
+                <a href="contact.html" class="small fw-semibold">Full Directory →</a>
+              </div>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="facility-feature-tag"><strong>Tower A</strong> Magnolia (Ext. 101)</span>
+                <span class="facility-feature-tag"><strong>Tower B</strong> Cypress (Ext. 102)</span>
+                <span class="facility-feature-tag"><strong>Tower C</strong> Cedar (Ext. 103)</span>
+                <span class="facility-feature-tag"><strong>Tower D</strong> Sovereign (Ext. 104)</span>
+                <span class="facility-feature-tag"><strong>Tower E</strong> Veranda (Ext. 105)</span>
+                <span class="facility-feature-tag"><strong>Tower F</strong> Horizon (Ext. 106)</span>
+                <span class="facility-feature-tag"><strong>Villas</strong> #01–#24 (Ext. 108)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="hero-home2-frame gsap-hero-fade">
+              <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85" alt="The Aurelia Crest Architectural Courtyard and Pavilion">
+              <div class="hero-architectural-caption">
+                <div>
+                  <div class="fw-bold small">The Central Podium &amp; Pavilion Promenade</div>
+                  <div class="text-muted" style="font-size: 0.78rem;">100% subterranean vehicular movement • 3.2 acres of pedestrian botanical lawns</div>
+                </div>
+                <a href="facilities.html" class="btn-rwa-accent btn-sm-rwa">
+                  <span>View Masterplan</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         2. VISUALLY PROMINENT NOTICE BOARD ("THE AURELIA GAZETTE")
+         ==================================================================== -->
+    <section id="gazette-board" class="section-padding">
+      <div class="container">
+        <div class="row align-items-end justify-content-between mb-4 g-3">
+          <div class="col-lg-7">
+            <div class="editorial-kicker">Official RWA Dispatch • Updated Daily</div>
+            <h2 class="section-title mb-1">The Aurelia Gazette &amp; Notice Board</h2>
+            <p class="section-subtitle mb-0">
+              Chronological register of official circulars, water and elevator maintenance advisories, gate security directives, and General Body notices.
+            </p>
+          </div>
+          <div class="col-lg-5">
+            <div class="filter-pills justify-content-lg-end" role="group" aria-label="Filter Gazette notices">
+              <button type="button" class="filter-pill-btn active" data-notice-filter="all">All</button>
+              <button type="button" class="filter-pill-btn" data-notice-filter="Maintenance">Maintenance</button>
+              <button type="button" class="filter-pill-btn" data-notice-filter="Security">Security</button>
+              <button type="button" class="filter-pill-btn" data-notice-filter="Guidelines">Governance</button>
+              <button type="button" class="filter-pill-btn" data-notice-filter="Upcoming Work">Upcoming</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <!-- Left Column: Pinned Priority Spotlight Circular -->
+          <div class="col-lg-5">
+            <div class="p-4 rounded-4 bg-navy h-100 d-flex flex-column justify-content-between border">
+              <div>
+                <div class="d-flex align-items-center justify-content-between mb-3">
+                  <span class="badge bg-danger text-white px-3 py-2"><i class="bi bi-pin-angle-fill me-1"></i>PINNED PRIORITY ADVISORY</span>
+                  <span class="font-mono-code text-white-50">AC-RWA/CIR/2026/114</span>
+                </div>
+                <h3 class="text-white fs-3 mb-3">Scheduled Overhead Tank UV Cleaning &amp; Water Supply Advisory</h3>
+                <p class="text-white-50 mb-4">
+                  In accordance with our bi-annual potable water hygiene protocol, mechanized 6-stage UV sanitization of domestic overhead reservoirs will be carried out across Phase-1 towers this Saturday.
+                </p>
+
+                <div class="p-3 rounded-3 mb-4" style="background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12);">
+                  <div class="row g-2 small">
+                    <div class="col-6">
+                      <span class="text-white-50 d-block">Date:</span>
+                      <strong class="text-white">Saturday, 14 Nov 2026</strong>
+                    </div>
+                    <div class="col-6">
+                      <span class="text-white-50 d-block">Outage Window:</span>
+                      <strong class="text-warning">10:00 AM – 02:30 PM</strong>
+                    </div>
+                    <div class="col-6 mt-2">
+                      <span class="text-white-50 d-block">Affected Wings:</span>
+                      <strong class="text-white">Towers A, B, C &amp; Villas</strong>
+                    </div>
+                    <div class="col-6 mt-2">
+                      <span class="text-white-50 d-block">Emergency Tanker Desk:</span>
+                      <strong class="text-white">Intercom Ext. 402</strong>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="d-flex flex-wrap gap-2">
+                <button type="button" class="btn-rwa-gold flex-grow-1" data-notice-id="not-01">
+                  <i class="bi bi-file-earmark-text"></i>
+                  <span>Read Full Circular #114</span>
+                </button>
+                <a href="contact.html#enquiry-form" class="btn-rwa-light-outline">
+                  <span>Contact MEP Desk</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Chronological Ledger Rows -->
+          <div class="col-lg-7">
+            <!-- Row 1 -->
+            <div class="gazette-ledger-row" data-notice-category="Security">
+              <div>
+                <div class="d-flex align-items-center gap-2 mb-1">
+                  <span class="badge-rwa badge-security">Security</span>
+                  <span class="font-mono-code text-muted">AC-RWA/SEC/2026/109</span>
+                  <span class="notice-date ms-auto d-md-none">10 Nov 2026</span>
+                </div>
+                <h5 class="mb-1">Upgraded RFID Boom Barrier &amp; Visitor Pre-Approval Guidelines</h5>
+                <p class="small mb-0">Express RFID Left Lane activated at Main North Gate; updated parcel locker protocol after 10:30 PM.</p>
+              </div>
+              <div class="text-md-end flex-shrink-0">
+                <div class="notice-date d-none d-md-block mb-2">10 Nov 2026</div>
+                <button type="button" class="btn-rwa-outline btn-sm-rwa" data-notice-id="not-02">Read More →</button>
+              </div>
+            </div>
+
+            <!-- Row 2 -->
+            <div class="gazette-ledger-row" data-notice-category="Guidelines">
+              <div>
+                <div class="d-flex align-items-center gap-2 mb-1">
+                  <span class="badge-rwa badge-guidelines">Governance</span>
+                  <span class="font-mono-code text-muted">AC-RWA/GEN/2026/105</span>
+                </div>
+                <h5 class="mb-1">Quarterly General Body Meeting (QGBM) &amp; Annual Budget Review</h5>
+                <p class="small mb-0">Scheduled for Sunday, 22 Nov at Grand Sapphire Hall. Includes Q2 audit &amp; 180 kWp Solar Phase-II vote.</p>
+              </div>
+              <div class="text-md-end flex-shrink-0">
+                <div class="notice-date d-none d-md-block mb-2">08 Nov 2026</div>
+                <button type="button" class="btn-rwa-outline btn-sm-rwa" data-notice-id="not-03">Read More →</button>
+              </div>
+            </div>
+
+            <!-- Row 3 -->
+            <div class="gazette-ledger-row" data-notice-category="Upcoming Work">
+              <div>
+                <div class="d-flex align-items-center gap-2 mb-1">
+                  <span class="badge-rwa badge-maintenance">Upcoming Work</span>
+                  <span class="font-mono-code text-muted">AC-RWA/MNT/2026/101</span>
+                </div>
+                <h5 class="mb-1">High-Speed Elevator Preventive Rope &amp; Brake Calibration</h5>
+                <p class="small mb-0">Staggered OEM maintenance across Towers D, E &amp; F between 16 Nov and 18 Nov (11:00 AM – 04:00 PM).</p>
+              </div>
+              <div class="text-md-end flex-shrink-0">
+                <div class="notice-date d-none d-md-block mb-2">05 Nov 2026</div>
+                <button type="button" class="btn-rwa-outline btn-sm-rwa" data-notice-id="not-04">Read More →</button>
+              </div>
+            </div>
+
+            <!-- Row 4 -->
+            <div class="gazette-ledger-row" data-notice-category="Guidelines">
+              <div>
+                <div class="d-flex align-items-center gap-2 mb-1">
+                  <span class="badge-rwa badge-guidelines">Guidelines</span>
+                  <span class="font-mono-code text-muted">AC-RWA/GUI/2026/098</span>
+                </div>
+                <h5 class="mb-1">Updated Balcony Aesthetics, Pet Walking &amp; Quiet Hours Charter</h5>
+                <p class="small mb-0">Standing bylaws on interior carpentry noise hours (09:30 AM – 05:30 PM) and East Perimeter pet trail.</p>
+              </div>
+              <div class="text-md-end flex-shrink-0">
+                <div class="notice-date d-none d-md-block mb-2">02 Nov 2026</div>
+                <button type="button" class="btn-rwa-outline btn-sm-rwa" data-notice-id="not-05">Read More →</button>
+              </div>
+            </div>
+
+            <!-- Row 5 -->
+            <div class="gazette-ledger-row mb-0" data-notice-category="Maintenance">
+              <div>
+                <div class="d-flex align-items-center gap-2 mb-1">
+                  <span class="badge-rwa badge-maintenance">Maintenance</span>
+                  <span class="font-mono-code text-muted">AC-RWA/MNT/2026/094</span>
+                </div>
+                <h5 class="mb-1">Pre-Winter Botanical Pruning &amp; Organic Anti-Mosquito Fogging</h5>
+                <p class="small mb-0">Low-smoke herbal citronella fogging every Friday evening (05:30 PM – 06:45 PM) across podium &amp; basements.</p>
+              </div>
+              <div class="text-md-end flex-shrink-0">
+                <div class="notice-date d-none d-md-block mb-2">29 Oct 2026</div>
+                <button type="button" class="btn-rwa-outline btn-sm-rwa" data-notice-id="not-06">Read More →</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. ALTERNATIVE FACILITIES SHOWCASE (TABBED ARCHITECTURAL ZONES)
+         ==================================================================== -->
+    <section id="architectural-amenities" class="section-padding bg-surface-alt border-top border-bottom">
+      <div class="container">
+        <div class="row align-items-end justify-content-between mb-4 g-3">
+          <div class="col-lg-7">
+            <div class="editorial-kicker">Curated Resident Amenities</div>
+            <h2 class="section-title mb-1">Four Architectural Amenity Zones</h2>
+            <p class="section-subtitle mb-0">
+              Explore our recreational and social infrastructure organized by architectural zone—from the 28,000 sq. ft. Pavilion to subterranean EV bays.
+            </p>
+          </div>
+          <div class="col-lg-5 text-lg-end">
+            <a href="facilities.html" class="btn-rwa-primary">
+              <span>Full Facilities Directory</span>
+              <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Bootstrap Nav Pills for Zone Switcher -->
+        <ul class="nav nav-pills gap-2 mb-4" id="zoneTabs" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="filter-pill-btn active" id="zone1-tab" data-bs-toggle="pill" data-bs-target="#zone1-pane" type="button" role="tab" aria-controls="zone1-pane" aria-selected="true">
+              01. Pavilion &amp; Banquet Hall
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="filter-pill-btn" id="zone2-tab" data-bs-toggle="pill" data-bs-target="#zone2-pane" type="button" role="tab" aria-controls="zone2-pane" aria-selected="false">
+              02. Aquatics &amp; Pulse Gym
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="filter-pill-btn" id="zone3-tab" data-bs-toggle="pill" data-bs-target="#zone3-pane" type="button" role="tab" aria-controls="zone3-pane" aria-selected="false">
+              03. Sports Courts &amp; Indoor Arena
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="filter-pill-btn" id="zone4-tab" data-bs-toggle="pill" data-bs-target="#zone4-pane" type="button" role="tab" aria-controls="zone4-pane" aria-selected="false">
+              04. Botanical Greens, Kids &amp; EV Parking
+            </button>
+          </li>
+        </ul>
+
+        <div class="tab-content" id="zoneTabsContent">
+          <!-- Zone 1 -->
+          <div class="tab-pane fade show active" id="zone1-pane" role="tabpanel" aria-labelledby="zone1-tab">
+            <div class="facility-editorial-row">
+              <div class="row g-0">
+                <div class="col-lg-6">
+                  <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=85" alt="The Aurelia Pavilion Clubhouse" class="facility-editorial-img">
+                </div>
+                <div class="col-lg-6 p-4 p-xl-5 d-flex flex-column justify-content-between">
+                  <div>
+                    <span class="badge-rwa badge-events mb-2">Zone 01 • Social &amp; Cultural Hub</span>
+                    <h3 class="fs-2 mb-3">The Aurelia Pavilion Clubhouse &amp; Grand Sapphire Banquet Hall</h3>
+                    <p>
+                      Designed as a serene third-space for residents working remotely or hosting family milestones. Includes soundproof co-working suites, a 2,400-volume community library, and a 220-guest acoustic banquet hall with an attached lawn.
+                    </p>
+                    <div class="row g-3 my-3 p-3 rounded bg-surface-alt border small">
+                      <div class="col-sm-6">
+                        <strong class="d-block">Clubhouse Hours:</strong>
+                        <span class="text-muted">06:00 AM – 10:30 PM Daily</span>
+                      </div>
+                      <div class="col-sm-6">
+                        <strong class="d-block">Community Hall Capacity:</strong>
+                        <span class="text-muted">220 Guests + Pre-Function Lawn</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="d-flex flex-wrap gap-2">
+                    <button type="button" class="btn-rwa-primary btn-sm-rwa" data-facility-id="fac-clubhouse">Clubhouse Rules &amp; Info</button>
+                    <button type="button" class="btn-rwa-outline btn-sm-rwa" data-facility-id="fac-hall">Banquet Hall Tariff &amp; Booking</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Zone 2 -->
+          <div class="tab-pane fade" id="zone2-pane" role="tabpanel" aria-labelledby="zone2-tab">
+            <div class="facility-editorial-row">
+              <div class="row g-0">
+                <div class="col-lg-6">
+                  <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=1200&q=85" alt="Temperature Controlled Lap Pool and Gym" class="facility-editorial-img">
+                </div>
+                <div class="col-lg-6 p-4 p-xl-5 d-flex flex-column justify-content-between">
+                  <div>
+                    <span class="badge-rwa badge-security mb-2">Zone 02 • Wellness &amp; Aquatics</span>
+                    <h3 class="fs-2 mb-3">25m Ozone Lap Pool &amp; Pulse Strength Studio</h3>
+                    <p>
+                      Start your mornings with a swim in our low-chlorine, temperature-regulated 6-lane pool or train with certified floor coaches at the Technogym-equipped fitness and Pilates center.
+                    </p>
+                    <div class="row g-3 my-3 p-3 rounded bg-surface-alt border small">
+                      <div class="col-sm-6">
+                        <strong class="d-block">Pool Timings:</strong>
+                        <span class="text-muted">06:00–10:00 AM &amp; 04:00–09:00 PM</span>
+                      </div>
+                      <div class="col-sm-6">
+                        <strong class="d-block">Gymnasium Timings:</strong>
+                        <span class="text-muted">05:30 AM – 10:30 PM Daily</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="d-flex flex-wrap gap-2">
+                    <button type="button" class="btn-rwa-primary btn-sm-rwa" data-facility-id="fac-pool">Pool Rules &amp; Lifeguard Schedule</button>
+                    <button type="button" class="btn-rwa-outline btn-sm-rwa" data-facility-id="fac-gym">Gymnasium &amp; Yoga Info</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Zone 3 -->
+          <div class="tab-pane fade" id="zone3-pane" role="tabpanel" aria-labelledby="zone3-tab">
+            <div class="facility-editorial-row">
+              <div class="row g-0">
+                <div class="col-lg-6">
+                  <img src="https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?auto=format&fit=crop&w=1200&q=85" alt="Sports Courts and Indoor Arena" class="facility-editorial-img">
+                </div>
+                <div class="col-lg-6 p-4 p-xl-5 d-flex flex-column justify-content-between">
+                  <div>
+                    <span class="badge-rwa badge-maintenance mb-2">Zone 03 • Active Sports Wing</span>
+                    <h3 class="fs-2 mb-3">Indoor Badminton Courts, Floodlit Tennis &amp; Billiards Lounge</h3>
+                    <p>
+                      BWF-grade maple wood indoor badminton courts, ITF-standard outdoor synthetic tennis court, half-basketball turf, and a dedicated English billiards and table tennis lounge.
+                    </p>
+                    <div class="row g-3 my-3 p-3 rounded bg-surface-alt border small">
+                      <div class="col-sm-6">
+                        <strong class="d-block">Sports Courts:</strong>
+                        <span class="text-muted">06:00 AM – 10:00 PM (60-Min Slots)</span>
+                      </div>
+                      <div class="col-sm-6">
+                        <strong class="d-block">Weekend Coaching:</strong>
+                        <span class="text-muted">Junior &amp; Adult Batches Available</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="d-flex flex-wrap gap-2">
+                    <button type="button" class="btn-rwa-primary btn-sm-rwa" data-facility-id="fac-courts">Court Booking Policy</button>
+                    <button type="button" class="btn-rwa-outline btn-sm-rwa" data-facility-id="fac-indoor">Indoor Games Lounge</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Zone 4 -->
+          <div class="tab-pane fade" id="zone4-pane" role="tabpanel" aria-labelledby="zone4-tab">
+            <div class="facility-editorial-row">
+              <div class="row g-0">
+                <div class="col-lg-6">
+                  <img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1200&q=85" alt="Botanical Zen Gardens and Play Park" class="facility-editorial-img">
+                </div>
+                <div class="col-lg-6 p-4 p-xl-5 d-flex flex-column justify-content-between">
+                  <div>
+                    <span class="badge-rwa badge-guidelines mb-2">Zone 04 • Podium Greens &amp; Infrastructure</span>
+                    <h3 class="fs-2 mb-3">Botanical Gardens, EPDM Play Park &amp; Subterranean EV Parking</h3>
+                    <p>
+                      3.2 acres of vehicle-free botanical lawns, senior citizen reflexology paths, impact-safe children's play park, and two basement levels with 16 EV fast-charging bays.
+                    </p>
+                    <div class="row g-3 my-3 p-3 rounded bg-surface-alt border small">
+                      <div class="col-sm-6">
+                        <strong class="d-block">Podium &amp; Jogging Loop:</strong>
+                        <span class="text-muted">1.4 km Rubberized Perimeter Track</span>
+                      </div>
+                      <div class="col-sm-6">
+                        <strong class="d-block">Basement EV Charging:</strong>
+                        <span class="text-muted">16 Type-2 AC/DC Metered Bays</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="d-flex flex-wrap gap-2">
+                    <button type="button" class="btn-rwa-primary btn-sm-rwa" data-facility-id="fac-gardens">Botanical Gardens Info</button>
+                    <button type="button" class="btn-rwa-outline btn-sm-rwa" data-facility-id="fac-kids">Kids Play Area</button>
+                    <button type="button" class="btn-rwa-outline btn-sm-rwa" data-facility-id="fac-parking">EV &amp; Visitor Parking</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. DISTINCT UPCOMING EVENTS LAYOUT (EDITORIAL CALENDAR LEDGER)
+         ==================================================================== -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="row align-items-end justify-content-between mb-5 g-3">
+          <div class="col-lg-7">
+            <div class="editorial-kicker">Cultural &amp; Civic Life</div>
+            <h2 class="section-title mb-1">Community Almanac &amp; Upcoming Gatherings</h2>
+            <p class="section-subtitle mb-0">
+              Curated seasonal celebrations, inter-tower tournaments, classical recitals, and General Body townhalls. (Editable sample events)
+            </p>
+          </div>
+          <div class="col-lg-5 text-lg-end">
+            <a href="events.html" class="btn-rwa-outline">
+              <span>View Complete Events Archive</span>
+              <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <!-- Event Strip 1 -->
+          <div class="col-lg-6">
+            <div class="p-4 rounded-3 bg-surface border h-100 d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3">
+              <div class="d-flex align-items-start gap-3">
+                <div class="p-3 rounded text-center bg-navy text-white flex-shrink-0" style="min-width: 74px;">
+                  <span class="d-block fs-3 fw-bold font-serif-heading text-warning lh-1">22</span>
+                  <span class="small text-uppercase">NOV</span>
+                </div>
+                <div>
+                  <span class="badge-rwa badge-urgent mb-1">Residents' Meetings</span>
+                  <h5 class="mb-1">Quarterly General Body Meeting (QGBM)</h5>
+                  <div class="small text-muted mb-1"><i class="bi bi-clock me-1"></i>10:30 AM – 01:00 PM • Grand Sapphire Hall</div>
+                  <p class="small mb-0">Q2 audited accounts, rooftop solar Phase-II vote &amp; open house.</p>
+                </div>
+              </div>
+              <button type="button" class="btn-rwa-primary btn-sm-rwa flex-shrink-0" data-event-id="evt-05">RSVP / Agenda</button>
+            </div>
+          </div>
+
+          <!-- Event Strip 2 -->
+          <div class="col-lg-6">
+            <div class="p-4 rounded-3 bg-surface border h-100 d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3">
+              <div class="d-flex align-items-start gap-3">
+                <div class="p-3 rounded text-center bg-navy text-white flex-shrink-0" style="min-width: 74px;">
+                  <span class="d-block fs-3 fw-bold font-serif-heading text-warning lh-1">28</span>
+                  <span class="small text-uppercase">NOV</span>
+                </div>
+                <div>
+                  <span class="badge-rwa badge-events mb-1">Community Festivals</span>
+                  <h5 class="mb-1">Aurelia Grand Winter Carnival &amp; Flea Market</h5>
+                  <div class="small text-muted mb-1"><i class="bi bi-clock me-1"></i>04:00 PM – 10:00 PM • Central Amphitheater</div>
+                  <p class="small mb-0">35+ resident entrepreneur stalls, live bands &amp; artisan food pop-ups.</p>
+                </div>
+              </div>
+              <button type="button" class="btn-rwa-primary btn-sm-rwa flex-shrink-0" data-event-id="evt-01">RSVP / Stalls</button>
+            </div>
+          </div>
+
+          <!-- Event Strip 3 -->
+          <div class="col-lg-6">
+            <div class="p-4 rounded-3 bg-surface border h-100 d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3">
+              <div class="d-flex align-items-start gap-3">
+                <div class="p-3 rounded text-center bg-navy text-white flex-shrink-0" style="min-width: 74px;">
+                  <span class="d-block fs-3 fw-bold font-serif-heading text-warning lh-1">05</span>
+                  <span class="small text-uppercase">DEC</span>
+                </div>
+                <div>
+                  <span class="badge-rwa badge-security mb-1">Sports Activities</span>
+                  <h5 class="mb-1">Inter-Tower Badminton &amp; TT Premier League</h5>
+                  <div class="small text-muted mb-1"><i class="bi bi-clock me-1"></i>07:30 AM – 08:00 PM • Clubhouse Arena L1</div>
+                  <p class="small mb-0">Championship fixtures across Junior, Open &amp; Veterans categories.</p>
+                </div>
+              </div>
+              <button type="button" class="btn-rwa-primary btn-sm-rwa flex-shrink-0" data-event-id="evt-02">Register</button>
+            </div>
+          </div>
+
+          <!-- Event Strip 4 -->
+          <div class="col-lg-6">
+            <div class="p-4 rounded-3 bg-surface border h-100 d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3">
+              <div class="d-flex align-items-start gap-3">
+                <div class="p-3 rounded text-center bg-navy text-white flex-shrink-0" style="min-width: 74px;">
+                  <span class="d-block fs-3 fw-bold font-serif-heading text-warning lh-1">12</span>
+                  <span class="small text-uppercase">DEC</span>
+                </div>
+                <div>
+                  <span class="badge-rwa badge-guidelines mb-1">Cultural Events</span>
+                  <h5 class="mb-1">Classical Music Under the Stars — Baithak</h5>
+                  <div class="small text-muted mb-1"><i class="bi bi-clock me-1"></i>06:30 PM – 09:00 PM • Botanical Zen Court</div>
+                  <p class="small mb-0">Acoustic sitar &amp; flute recital under lantern-lit banyan trees.</p>
+                </div>
+              </div>
+              <button type="button" class="btn-rwa-primary btn-sm-rwa flex-shrink-0" data-event-id="evt-03">Reserve Seat</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. GOVERNANCE TRANSPARENCY & SUSTAINABILITY STORYTELLING (HOME 2 UNIQUE)
+         ==================================================================== -->
+    <section class="section-padding bg-surface-alt border-top">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <div class="editorial-kicker">Open-Book RWA Stewardship</div>
+            <h2 class="section-title">How Every Rupee of Maintenance Works for Our Community</h2>
+            <p>
+              Unlike opaque property management setups, The Aurelia Crest RWA publishes monthly vendor SLA scorecards, water quality lab reports, and corpus utilization charts.
+            </p>
+            <div class="p-3 rounded-3 bg-surface border mb-4">
+              <div class="d-flex justify-content-between small fw-bold mb-1">
+                <span>24/7 Security &amp; Perimeter Vigilance</span>
+                <span>34%</span>
+              </div>
+              <div class="progress mb-3" style="height: 6px;">
+                <div class="progress-bar bg-dark" style="width: 34%"></div>
+              </div>
+              <div class="d-flex justify-content-between small fw-bold mb-1">
+                <span>MEP Engineering, Lifts, WTP &amp; DG Maintenance</span>
+                <span>29%</span>
+              </div>
+              <div class="progress mb-3" style="height: 6px;">
+                <div class="progress-bar bg-info" style="width: 29%"></div>
+              </div>
+              <div class="d-flex justify-content-between small fw-bold mb-1">
+                <span>Housekeeping, Horticulture &amp; Waste Composting</span>
+                <span>22%</span>
+              </div>
+              <div class="progress mb-3" style="height: 6px;">
+                <div class="progress-bar bg-success" style="width: 22%"></div>
+              </div>
+              <div class="d-flex justify-content-between small fw-bold mb-1">
+                <span>Sinking Fund &amp; Capital Infrastructure Reserve</span>
+                <span>15%</span>
+              </div>
+              <div class="progress" style="height: 6px;">
+                <div class="progress-bar bg-warning" style="width: 15%"></div>
+              </div>
+            </div>
+            <a href="about.html" class="btn-rwa-primary">
+              <span>View Committee &amp; Governance Charter</span>
+              <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="row g-4">
+              <div class="col-sm-6">
+                <div class="feature-pillar-card">
+                  <div class="pillar-icon"><i class="bi bi-sun-fill"></i></div>
+                  <h5>320 kWp Rooftop Solar Array</h5>
+                  <p class="small mb-0">Generates 42% of common-area electricity for corridor lighting, basement ventilation, and garden pumps.</p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="feature-pillar-card">
+                  <div class="pillar-icon"><i class="bi bi-droplet-fill"></i></div>
+                  <h5>Zero-Liquid-Discharge STP</h5>
+                  <p class="small mb-0">100% recycled tertiary-treated water sustains our 3.2 acres of botanical lawns and flushing lines.</p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="feature-pillar-card">
+                  <div class="pillar-icon"><i class="bi bi-recycle"></i></div>
+                  <h5>In-House Organic Composter</h5>
+                  <p class="small mb-0">650 kg of segregated wet kitchen waste is converted weekly into nutrient-rich manure for resident planters.</p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="feature-pillar-card">
+                  <div class="pillar-icon"><i class="bi bi-headset"></i></div>
+                  <h5>Dedicated Resident Helpdesk</h5>
+                  <p class="small mb-0">On-site plumbers, electricians, and carpenters stationed 24/7 at the Basement-1 Engineering Control Room.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Strip -->
+    <section class="section-padding-sm bg-navy">
+      <div class="container">
+        <div class="row align-items-center justify-content-between g-4">
+          <div class="col-lg-8">
+            <h2 class="text-white mb-2">Have a Maintenance Request, Suggestion, or Moving-In Query?</h2>
+            <p class="text-white-50 mb-0">
+              Reach out to the Aurelia Crest RWA Secretariat or log your resident enquiry online for prompt assistance.
+            </p>
+          </div>
+          <div class="col-lg-4 text-lg-end d-flex flex-wrap gap-2 justify-content-lg-end">
+            <a href="contact.html#enquiry-form" class="btn-rwa-gold">Submit Resident Enquiry</a>
+            <a href="login.html" class="btn-rwa-light-outline">Resident Login</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Consistent Footer -->
+  <footer class="rwa-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <div class="brand-crest">AC</div>
+            <div>
+              <span class="brand-text-main text-white">The Aurelia Crest</span>
+              <span class="brand-text-sub text-white-50">Residents Welfare Association</span>
+            </div>
+          </div>
+          <p class="mb-3">
+            Registered under the Karnataka Societies Registration Act (Reg. No. BLR-S42-2019). Dedicated to transparent governance, sustainable living, and community welfare across 420 residences.
+          </p>
+          <div class="d-flex align-items-center gap-2">
+            <a href="contact.html" class="social-icon-btn" aria-label="Community WhatsApp Channel"><i class="bi bi-whatsapp"></i></a>
+            <a href="events.html" class="social-icon-btn" aria-label="Community Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="about.html" class="social-icon-btn" aria-label="Community LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="mailto:helpdesk@aureliacrest-rwa.org" class="social-icon-btn" aria-label="Email RWA Office"><i class="bi bi-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <h5>Portal Navigation</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Home 1 (Classic)</a></li>
+            <li><a href="home-2.html">Home 2 (Editorial)</a></li>
+            <li><a href="facilities.html">Facilities Showcase</a></li>
+            <li><a href="events.html">Community Events</a></li>
+            <li><a href="about.html">About &amp; Committee</a></li>
+            <li><a href="contact.html">Contact &amp; Enquiry</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <h5>Resident Services</h5>
+          <ul class="footer-links">
+            <li><a href="#gazette-board">Notices &amp; Circulars</a></li>
+            <li><a href="facilities.html#clubhouse">Clubhouse &amp; Banquet Hall</a></li>
+            <li><a href="facilities.html#sports">Sports &amp; Pool Timings</a></li>
+            <li><a href="contact.html#enquiry-form">Maintenance Enquiry</a></li>
+            <li><a href="login.html">Resident Portal Login</a></li>
+            <li><a href="signup.html">New Resident Registration</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4 col-lg-3">
+          <h5>RWA Secretariat</h5>
+          <p class="small mb-2">
+            <i class="bi bi-geo-alt text-warning me-2"></i>Clubhouse Level G, The Aurelia Crest, Sector 42, Whitefield Boulevard, Bengaluru – 560066
+          </p>
+          <p class="small mb-2">
+            <i class="bi bi-telephone text-warning me-2"></i><a href="tel:+918041208810" class="text-white-50">+91 80 4120 8810</a>
+          </p>
+          <p class="small mb-3">
+            <i class="bi bi-envelope text-warning me-2"></i><a href="mailto:helpdesk@aureliacrest-rwa.org" class="text-white-50">helpdesk@aureliacrest-rwa.org</a>
+          </p>
+          <a href="contact.html#map-section" class="btn-rwa-light-outline btn-sm-rwa">
+            <i class="bi bi-map"></i>
+            <span>View Campus Map</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
+        <div>© 2026 The Aurelia Crest Residents Welfare Association. All rights reserved. (Editable Commercial Template)</div>
+        <div class="d-flex gap-3">
+          <a href="about.html#governance" class="text-white-50">Community Bylaws</a>
+          <a href="contact.html" class="text-white-50">Emergency Directory</a>
+          <a href="login.html" class="text-white-50">Resident Login</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button type="button" id="backToTopBtn" class="back-to-top-btn" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- Shared Interactive Modals (Notice, Facility, Event) -->
+  <div class="modal fade" id="noticeDetailModal" tabindex="-1" aria-labelledby="modalNoticeTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content modal-content-rwa">
+        <div class="modal-header modal-header-rwa d-flex align-items-center justify-content-between">
+          <div class="d-flex align-items-center gap-2 flex-wrap">
+            <span id="modalNoticeBadge" class="badge-rwa badge-urgent">Urgent Notice</span>
+            <span id="modalNoticeRef" class="font-mono-code text-muted">AC-RWA/CIR/2026/114</span>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body modal-body-rwa">
+          <div class="text-muted small mb-2" id="modalNoticeDate"><i class="bi bi-calendar3 me-1"></i>14 Nov 2026</div>
+          <h3 id="modalNoticeTitle" class="fs-4 mb-3">Notice Title</h3>
+          <div class="row g-3 p-3 rounded bg-surface-alt border mb-3 small">
+            <div class="col-sm-6">
+              <div class="text-muted">Issued By:</div>
+              <div class="fw-semibold" id="modalNoticeIssuedBy"></div>
+            </div>
+            <div class="col-sm-6">
+              <div class="text-muted">Applicable Towers / Zones:</div>
+              <div class="fw-semibold" id="modalNoticeBlocks"></div>
+            </div>
+            <div class="col-sm-6">
+              <div class="text-muted">Effective Schedule:</div>
+              <div class="fw-semibold text-teal" id="modalNoticeSchedule"></div>
+            </div>
+            <div class="col-sm-6">
+              <div class="text-muted">Helpdesk Contact:</div>
+              <div class="fw-semibold" id="modalNoticeContact"></div>
+            </div>
+          </div>
+          <div id="modalNoticeBody" class="mb-0"></div>
+        </div>
+        <div class="modal-footer modal-footer-rwa justify-content-between">
+          <button type="button" id="copyCircularRefBtn" class="btn-rwa-outline btn-sm-rwa">
+            <i class="bi bi-clipboard me-1"></i>Copy Circular Ref
+          </button>
+          <div class="d-flex gap-2">
+            <a href="contact.html#enquiry-form" class="btn-rwa-primary btn-sm-rwa">Raise Query</a>
+            <button type="button" class="btn-rwa-outline btn-sm-rwa" data-bs-dismiss="modal">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="facilityDetailModal" tabindex="-1" aria-labelledby="modalFacilityName" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content modal-content-rwa">
+        <div class="modal-header modal-header-rwa">
+          <div>
+            <span id="modalFacilityCategory" class="badge-rwa badge-guidelines mb-1">Amenity</span>
+            <h4 id="modalFacilityName" class="mb-0 fs-4">Facility Name</h4>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body modal-body-rwa">
+          <p id="modalFacilityDesc" class="mb-3"></p>
+          <div class="row g-3 p-3 rounded bg-surface-alt border mb-3 small">
+            <div class="col-md-6">
+              <div class="text-muted">Operating Hours (Sample):</div>
+              <div class="fw-semibold" id="modalFacilityHours"></div>
+            </div>
+            <div class="col-md-6">
+              <div class="text-muted">Resident Access Policy:</div>
+              <div class="fw-semibold" id="modalFacilityAccess"></div>
+            </div>
+            <div class="col-12">
+              <div class="text-muted">Booking &amp; Usage Information:</div>
+              <div class="fw-semibold" id="modalFacilityBooking"></div>
+            </div>
+          </div>
+          <h6 class="small text-uppercase fw-bold text-muted mb-2">Key Features</h6>
+          <div id="modalFacilityFeatures" class="facility-feature-list mb-3"></div>
+          <div class="p-3 rounded border mb-3 small">
+            <strong class="d-block mb-1"><i class="bi bi-shield-check text-teal me-1"></i>Resident Etiquette &amp; Rules:</strong>
+            <span id="modalFacilityRules" class="text-muted"></span>
+          </div>
+          <hr>
+          <h6 class="mb-2">Quick Facility Slot / Booking Enquiry (Frontend Demo)</h6>
+          <form id="facilitySlotRequestForm" class="row g-2">
+            <input type="hidden" id="modalFacilitySelectInput" value="">
+            <div class="col-sm-4">
+              <input type="text" id="facReqFlat" class="form-control-rwa form-control-sm" placeholder="Tower & Flat (e.g. B-402)" required>
+            </div>
+            <div class="col-sm-4">
+              <input type="date" class="form-control-rwa form-control-sm" required>
+            </div>
+            <div class="col-sm-4">
+              <button type="submit" class="btn-rwa-primary btn-sm-rwa w-100">Request Slot Info</button>
+            </div>
+          </form>
+          <div id="facilityModalFeedback" class="mt-2 d-none"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="eventDetailModal" tabindex="-1" aria-labelledby="modalEventTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content modal-content-rwa">
+        <div class="modal-header modal-header-rwa">
+          <div>
+            <span id="modalEventCategory" class="badge-rwa badge-events mb-1">Community Event</span>
+            <h4 id="modalEventTitle" class="mb-0 fs-4">Event Title</h4>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body modal-body-rwa">
+          <div class="row g-3 p-3 rounded bg-surface-alt border mb-3 small">
+            <div class="col-sm-6">
+              <div class="text-muted">Date &amp; Time:</div>
+              <div class="fw-semibold" id="modalEventDate"></div>
+            </div>
+            <div class="col-sm-6">
+              <div class="text-muted">Venue / Location:</div>
+              <div class="fw-semibold" id="modalEventLocation"></div>
+            </div>
+            <div class="col-sm-6">
+              <div class="text-muted">Organized By:</div>
+              <div class="fw-semibold" id="modalEventOrganizer"></div>
+            </div>
+            <div class="col-sm-6">
+              <div class="text-muted">Participation / Eligibility:</div>
+              <div class="fw-semibold" id="modalEventCapacity"></div>
+            </div>
+          </div>
+          <p id="modalEventDetails" class="mb-4"></p>
+          <div class="p-3 rounded border bg-surface-alt">
+            <h6 class="mb-2"><i class="bi bi-calendar-check text-teal me-1"></i>Resident Event RSVP / Stall Enquiry (Sample Form)</h6>
+            <form id="eventRsvpForm" class="row g-2">
+              <input type="hidden" id="rsvpEventNameInput" value="">
+              <div class="col-sm-4">
+                <input type="text" id="rsvpResidentName" class="form-control-rwa" placeholder="Your Full Name" required>
+              </div>
+              <div class="col-sm-4">
+                <input type="text" id="rsvpFlatNo" class="form-control-rwa" placeholder="Tower & Flat (e.g. A-701)" required>
+              </div>
+              <div class="col-sm-2">
+                <select id="rsvpAttendees" class="form-select-rwa" aria-label="Attendees">
+                  <option value="1">1 Guest</option>
+                  <option value="2" selected>2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                </select>
+              </div>
+              <div class="col-sm-2">
+                <button type="submit" class="btn-rwa-primary w-100">RSVP</button>
+              </div>
+            </form>
+            <div id="eventRsvpFeedback" class="mt-2 d-none"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+
