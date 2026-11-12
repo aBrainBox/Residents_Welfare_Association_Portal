@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>About Our Community &amp; RWA Committee | The Aurelia Crest Portal</title>
   <meta name="description" content="Learn about The Aurelia Crest Residents Welfare Association (RWA), our community vision, mission, welfare initiatives, security commitment, and elected Managing Committee.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,25 +19,9 @@
   <!-- Custom CSS -->
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body>
+<body class="has-fixed-navbar">
 
-  <!-- Top Bar -->
-  <div class="rwa-topbar d-none d-lg-block">
-    <div class="container d-flex align-items-center justify-content-between">
-      <div class="d-flex align-items-center gap-4">
-        <span><span class="status-dot me-2"></span><strong>Regd. Society No. BLR-S42-2019:</strong> Elected 2025–2027 Managing Committee</span>
-        <span class="text-white-50">|</span>
-        <span><i class="bi bi-telephone text-warning me-1"></i>RWA Secretariat: <a href="tel:+918041208810" class="fw-semibold">+91 80 4120 8810 (Ext. 201)</a></span>
-      </div>
-      <div class="d-flex align-items-center gap-3">
-        <span><i class="bi bi-clock me-1"></i>Committee Open Hour: Saturdays 11:00 AM – 01:00 PM</span>
-        <span class="text-white-50">|</span>
-        <a href="mailto:secretariat@aureliacrest-rwa.org">secretariat@aureliacrest-rwa.org</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Mandatory Sticky Navbar -->
+  <!-- Mandatory Fixed Navbar -->
   <header class="rwa-navbar">
     <div class="container">
       <nav class="navbar navbar-expand-xl p-0" aria-label="Main Navigation">
@@ -49,6 +34,7 @@
         </a>
 
         <div class="d-flex align-items-center gap-2 d-xl-none">
+          <button type="button" class="rtl-toggle-btn" data-rtl-toggle aria-label="Toggle RTL layout">RTL</button>
           <button type="button" class="theme-toggle-btn" data-theme-toggle aria-label="Toggle theme">
             <i class="bi bi-moon-stars-fill"></i>
           </button>
@@ -79,32 +65,30 @@
               </ul>
             </li>
             <li class="nav-item">
+              <a class="nav-link active" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
               <a class="nav-link" href="facilities.html">Facilities</a>
             </li>
             <li class="nav-item">
               <a class="nav-link" href="events.html">Events</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link active" href="about.html">About</a>
-            </li>
-            <li class="nav-item">
               <a class="nav-link" href="contact.html">Contact</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="login.html">Login</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="signup.html">Sign Up</a>
+              <a class="nav-link" href="dashboard.html">Dashboard</a>
             </li>
           </ul>
 
           <div class="navbar-actions">
+            <button type="button" class="rtl-toggle-btn d-none d-xl-inline-flex" data-rtl-toggle aria-label="Toggle RTL layout">RTL</button>
             <button type="button" class="theme-toggle-btn d-none d-xl-inline-flex" data-theme-toggle aria-label="Toggle color theme">
               <i class="bi bi-moon-stars-fill"></i>
             </button>
-            <a href="contact.html#enquiry-form" class="btn-rwa-primary btn-sm-rwa">
-              <i class="bi bi-chat-left-text"></i>
-              <span>Resident Enquiry</span>
+            <a href="signup.html" class="btn-rwa-primary btn-sm-rwa">
+              <i class="bi bi-person-plus"></i>
+              <span>Sign Up</span>
             </a>
           </div>
         </div>
@@ -134,7 +118,7 @@
     <section class="section-padding">
       <div class="container">
         <div class="row align-items-center g-5">
-          <div class="col-lg-6">
+          <div class="col-xl-6">
             <span class="section-eyebrow"><i class="bi bi-buildings-fill"></i> Residential Association Overview</span>
             <h2 class="section-title">A Self-Governed Model Residential Society Since 2019</h2>
             <p>
@@ -168,10 +152,10 @@
             </div>
           </div>
 
-          <div class="col-lg-6">
+          <div class="col-xl-6">
             <div class="row g-3">
               <div class="col-6">
-                <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=700&q=80" alt="Aurelia Crest Residential Towers" class="rounded-3 shadow-xs w-100" style="height: 240px; object-fit: cover;">
+                <img src="https://images.unsplash.com/photo-1784894690165-8c6fe7dae24d?auto=format&fit=crop&w=700&q=80" alt="Aurelia Crest Residential Towers" class="rounded-3 shadow-xs w-100" style="height: 240px; object-fit: cover;">
               </div>
               <div class="col-6">
                 <img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=700&q=80" alt="Landscaped Podium Gardens" class="rounded-3 shadow-xs w-100" style="height: 240px; object-fit: cover;">
@@ -191,7 +175,7 @@
     <section id="governance" class="section-padding bg-surface-alt border-top border-bottom">
       <div class="container">
         <div class="row g-4 mb-5">
-          <div class="col-lg-6">
+          <div class="col-xl-6">
             <div class="p-4 p-xl-5 rounded-4 bg-surface border h-100">
               <span class="badge-rwa badge-guidelines mb-3"><i class="bi bi-compass me-1"></i>Our Community Vision</span>
               <h3 class="fs-2 mb-3">To Be the Benchmark for Sustainable, Dignified &amp; Inclusive Urban Community Living</h3>
@@ -200,7 +184,7 @@
               </p>
             </div>
           </div>
-          <div class="col-lg-6">
+          <div class="col-xl-6">
             <div class="p-4 p-xl-5 rounded-4 bg-navy text-white border h-100">
               <span class="badge bg-warning text-dark fw-bold mb-3"><i class="bi bi-bullseye me-1"></i>Our RWA Mission</span>
               <h3 class="text-white fs-2 mb-3">Proactive Estate Care, Open-Book Governance &amp; Neighborly Warmth</h3>
@@ -217,29 +201,29 @@
           <h2 class="section-title">Association Objectives &amp; Community Values</h2>
         </div>
 
-        <div class="row g-4">
-          <div class="col-md-6 col-lg-3">
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-6 col-xl-3">
             <div class="feature-pillar-card">
               <div class="pillar-icon"><i class="bi bi-file-earmark-spreadsheet"></i></div>
               <h5>100% Financial Transparency</h5>
               <p class="small mb-0">Quarterly external audits, competitive 3-bid vendor procurement, and public disclosure of sinking fund reserves.</p>
             </div>
           </div>
-          <div class="col-md-6 col-lg-3">
+          <div class="col-md-6 col-xl-3">
             <div class="feature-pillar-card">
               <div class="pillar-icon"><i class="bi bi-heart-pulse"></i></div>
               <h5>Inter-Generational Harmony</h5>
               <p class="small mb-0">Dedicated programs for toddlers, youth athletes, working professionals, and our respected Silver Years senior circle.</p>
             </div>
           </div>
-          <div class="col-md-6 col-lg-3">
+          <div class="col-md-6 col-xl-3">
             <div class="feature-pillar-card">
               <div class="pillar-icon"><i class="bi bi-globe-americas"></i></div>
               <h5>Ecological Stewardship</h5>
               <p class="small mb-0">Strict source waste segregation, 320 kWp solar harvesting, rainwater recharge wells, and zero single-use plastic at events.</p>
             </div>
           </div>
-          <div class="col-md-6 col-lg-3">
+          <div class="col-md-6 col-xl-3">
             <div class="feature-pillar-card">
               <div class="pillar-icon"><i class="bi bi-person-check"></i></div>
               <h5>Dignity of Support Staff</h5>
@@ -256,7 +240,7 @@
     <section class="section-padding">
       <div class="container">
         <div class="row g-5 align-items-center">
-          <div class="col-lg-6">
+          <div class="col-xl-6">
             <span class="section-eyebrow eyebrow-sage"><i class="bi bi-award"></i> Resident Welfare Initiatives</span>
             <h2 class="section-title">Key Welfare Programs Spearheaded by AC-RWA</h2>
             <p>
@@ -290,7 +274,7 @@
             </div>
           </div>
 
-          <div class="col-lg-6">
+          <div class="col-xl-6">
             <div class="p-4 p-xl-5 rounded-4 bg-surface-alt border">
               <span class="badge-rwa badge-security mb-2"><i class="bi bi-shield-lock-fill me-1"></i>Operational Charter</span>
               <h3 class="fs-3 mb-3">Our Security &amp; Maintenance Commitment</h3>
@@ -347,9 +331,9 @@
           </div>
         </div>
 
-        <div class="row g-4">
+        <div class="row g-4 justify-content-center">
           <!-- Profile 1: President -->
-          <div class="col-md-6 col-lg-3">
+          <div class="col-md-6 col-xl-3">
             <div class="committee-card">
               <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80" alt="Arjun V. Rajagopal" class="committee-img" loading="lazy">
               <div class="p-3">
@@ -363,7 +347,7 @@
           </div>
 
           <!-- Profile 2: Vice President -->
-          <div class="col-md-6 col-lg-3">
+          <div class="col-md-6 col-xl-3">
             <div class="committee-card">
               <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80" alt="Nandini Sengupta" class="committee-img" loading="lazy">
               <div class="p-3">
@@ -377,7 +361,7 @@
           </div>
 
           <!-- Profile 3: Hon. General Secretary -->
-          <div class="col-md-6 col-lg-3">
+          <div class="col-md-6 col-xl-3">
             <div class="committee-card">
               <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80" alt="Siddharth Kulkarni" class="committee-img" loading="lazy">
               <div class="p-3">
@@ -391,7 +375,7 @@
           </div>
 
           <!-- Profile 4: Hon. Treasurer -->
-          <div class="col-md-6 col-lg-3">
+          <div class="col-md-6 col-xl-3">
             <div class="committee-card">
               <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=80" alt="CA Priya Nair" class="committee-img" loading="lazy">
               <div class="p-3">
@@ -416,8 +400,8 @@
           <div class="d-flex align-items-center gap-3 mb-3">
             <div class="brand-crest">AC</div>
             <div>
-              <span class="brand-text-main text-white">The Aurelia Crest</span>
-              <span class="brand-text-sub text-white-50">Residents Welfare Association</span>
+              <span class="brand-text-main">The Aurelia Crest</span>
+              <span class="brand-text-sub">Residents Welfare Association</span>
             </div>
           </div>
           <p class="mb-3">
@@ -436,9 +420,9 @@
           <ul class="footer-links">
             <li><a href="index.html">Home 1 (Classic)</a></li>
             <li><a href="home-2.html">Home 2 (Editorial)</a></li>
+            <li><a href="about.html">About &amp; Committee</a></li>
             <li><a href="facilities.html">Facilities Showcase</a></li>
             <li><a href="events.html">Community Events</a></li>
-            <li><a href="about.html">About &amp; Committee</a></li>
             <li><a href="contact.html">Contact &amp; Enquiry</a></li>
           </ul>
         </div>
@@ -449,7 +433,7 @@
             <li><a href="index.html#community-notices">Notices &amp; Circulars</a></li>
             <li><a href="facilities.html#clubhouse">Clubhouse &amp; Banquet Hall</a></li>
             <li><a href="facilities.html#sports">Sports &amp; Pool Timings</a></li>
-            <li><a href="contact.html#enquiry-form">Maintenance Enquiry</a></li>
+            <li><a href="dashboard.html">Resident Dashboard</a></li>
             <li><a href="login.html">Resident Portal Login</a></li>
             <li><a href="signup.html">New Resident Registration</a></li>
           </ul>
@@ -461,12 +445,12 @@
             <i class="bi bi-geo-alt text-warning me-2"></i>Clubhouse Level G, The Aurelia Crest, Sector 42, Whitefield Boulevard, Bengaluru – 560066
           </p>
           <p class="small mb-2">
-            <i class="bi bi-telephone text-warning me-2"></i><a href="tel:+918041208810" class="text-white-50">+91 80 4120 8810</a>
+            <i class="bi bi-telephone text-warning me-2"></i><a href="tel:+918041208810" class="footer-contact-link">+91 80 4120 8810</a>
           </p>
           <p class="small mb-3">
-            <i class="bi bi-envelope text-warning me-2"></i><a href="mailto:helpdesk@aureliacrest-rwa.org" class="text-white-50">helpdesk@aureliacrest-rwa.org</a>
+            <i class="bi bi-envelope text-warning me-2"></i><a href="mailto:helpdesk@aureliacrest-rwa.org" class="footer-contact-link">helpdesk@aureliacrest-rwa.org</a>
           </p>
-          <a href="contact.html#map-section" class="btn-rwa-light-outline btn-sm-rwa">
+          <a href="contact.html#map-section" class="btn-rwa-outline btn-sm-rwa">
             <i class="bi bi-map"></i>
             <span>View Campus Map</span>
           </a>
@@ -476,9 +460,9 @@
       <div class="footer-bottom d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
         <div>© 2026 The Aurelia Crest Residents Welfare Association. All rights reserved. (Editable Commercial Template)</div>
         <div class="d-flex gap-3">
-          <a href="#governance" class="text-white-50">Community Bylaws</a>
-          <a href="contact.html" class="text-white-50">Emergency Directory</a>
-          <a href="login.html" class="text-white-50">Resident Login</a>
+          <a href="#governance">Community Bylaws</a>
+          <a href="contact.html">Emergency Directory</a>
+          <a href="dashboard.html">Resident Dashboard</a>
         </div>
       </div>
     </div>

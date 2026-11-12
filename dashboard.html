@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resident Dashboard | The Aurelia Crest RWA Portal</title>
+  <meta name="description" content="Resident self-service dashboard for paying monthly/quarterly maintenance dues, booking Clubhouse facilities, and raising RWA estate helpdesk complaints.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <div class="dashboard-shell" id="residentDashboardRoot">
+    <!-- Mobile Backdrop -->
+    <div class="dashboard-sidebar-backdrop" id="dashBackdrop"></div>
+
+    <!-- Full-Height Left Sidebar -->
+    <aside class="dashboard-sidebar" id="dashSidebar" aria-label="Resident Dashboard Navigation">
+      <div>
+        <a href="index.html" class="d-flex align-items-center gap-3 text-decoration-none mb-3 pb-3 border-bottom" style="border-color: rgba(255,255,255,0.12) !important;">
+          <div class="brand-crest">AC</div>
+          <div>
+            <span class="brand-text-main text-white d-block" style="font-size: 1.05rem;">The Aurelia Crest</span>
+            <span class="brand-text-sub d-block" style="color: rgba(255,255,255,0.68);">Resident Dashboard</span>
+          </div>
+        </a>
+
+        <div class="rounded-3 p-3 mb-4" style="background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12);">
+          <div class="d-flex align-items-center gap-2 mb-1">
+            <span class="badge bg-warning text-dark" style="font-size: 0.68rem;">VERIFIED OWNER</span>
+            <span class="small text-white-50" style="font-family: var(--font-mono); font-size: 0.72rem;">#RES-B704</span>
+          </div>
+          <div class="fw-semibold text-white">Raghavendra Kulkarni</div>
+          <div class="small" style="color: rgba(255,255,255,0.7);">Tower B (Banyan Wing) • Flat B-704</div>
+        </div>
+      </div>
+
+      <nav class="d-flex flex-column gap-1 flex-grow-1" aria-label="Dashboard Sections">
+        <button type="button" class="dashboard-nav-link active" data-dash-target="overview" data-dash-title="Resident Overview">
+          <i class="bi bi-grid-1x2-fill"></i>
+          <span>Overview</span>
+        </button>
+        <button type="button" class="dashboard-nav-link" data-dash-target="maintenance" data-dash-title="Pay Maintenance">
+          <i class="bi bi-credit-card-2-front-fill"></i>
+          <span>Pay Maintenance</span>
+        </button>
+        <button type="button" class="dashboard-nav-link" data-dash-target="clubhouse" data-dash-title="Book Clubhouse">
+          <i class="bi bi-calendar2-check-fill"></i>
+          <span>Book Clubhouse</span>
+        </button>
+        <button type="button" class="dashboard-nav-link" data-dash-target="complaints" data-dash-title="Raise Complaint">
+          <i class="bi bi-exclamation-diamond-fill"></i>
+          <span>Raise Complaint</span>
+        </button>
+      </nav>
+
+      <div class="pt-3 mt-3 border-top" style="border-color: rgba(255,255,255,0.12) !important;">
+        <a href="login.html" class="dashboard-logout-btn">
+          <i class="bi bi-box-arrow-left"></i>
+          <span>Logout</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Dashboard Main Content -->
+    <div class="dashboard-main">
+      <header class="dashboard-topbar">
+        <div class="d-flex align-items-center gap-3">
+          <button type="button" id="dashSidebarToggle" class="theme-toggle-btn d-xl-none" aria-label="Open dashboard menu">
+            <i class="bi bi-list fs-5"></i>
+          </button>
+          <div>
+            <h1 class="h4 mb-0" id="dashTopbarTitle">Resident Overview</h1>
+            <div class="small text-muted-rwa">Flat B-704 • Sample Resident Workspace</div>
+          </div>
+        </div>
+
+        <div class="d-flex align-items-center gap-2">
+          <button type="button" class="rtl-toggle-btn" data-rtl-toggle aria-label="Toggle RTL layout">RTL</button>
+          <button type="button" class="theme-toggle-btn" data-theme-toggle aria-label="Toggle color theme">
+            <i class="bi bi-moon-stars-fill"></i>
+          </button>
+        </div>
+      </header>
+
+      <main class="dashboard-content">
+        <!-- ================================================================
+             PANEL 1: OVERVIEW
+             ================================================================ -->
+        <section data-dash-panel="overview">
+          <div class="row g-4 mb-4 justify-content-center">
+            <div class="col-md-6 col-xl-4">
+              <div class="rwa-card p-4 h-100 d-flex flex-column justify-content-between">
+                <div>
+                  <div class="d-flex align-items-center justify-content-between mb-3">
+                    <span class="badge-rwa badge-urgent">Current Invoice</span>
+                    <i class="bi bi-receipt-cutoff fs-4 text-gold"></i>
+                  </div>
+                  <div class="small text-muted-rwa mb-1">Quarterly Maintenance Dues</div>
+                  <div class="h2 mb-1" id="overviewDueAmount" style="font-family: var(--font-mono);">₹6,850</div>
+                  <p class="small text-muted-rwa mb-3">Q3 Estate Cycle (Oct – Dec) • Due 15th</p>
+                </div>
+                <button type="button" class="btn-rwa-primary btn-sm-rwa w-100 justify-content-center" data-dash-jump="maintenance">
+                  <i class="bi bi-credit-card"></i>
+                  <span>Pay Maintenance</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-xl-4">
+              <div class="rwa-card p-4 h-100 d-flex flex-column justify-content-between">
+                <div>
+                  <div class="d-flex align-items-center justify-content-between mb-3">
+                    <span class="badge-rwa badge-facility">Clubhouse Access</span>
+                    <i class="bi bi-building-check fs-4 text-teal"></i>
+                  </div>
+                  <div class="small text-muted-rwa mb-1">Active Amenity Slots</div>
+                  <div class="h2 mb-1" style="font-family: var(--font-mono);">02</div>
+                  <p class="small text-muted-rwa mb-3">Badminton Court &amp; Sovereign Banquet Hall</p>
+                </div>
+                <button type="button" class="btn-rwa-outline btn-sm-rwa w-100 justify-content-center" data-dash-jump="clubhouse">
+                  <i class="bi bi-calendar-plus"></i>
+                  <span>Book Clubhouse</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-xl-4">
+              <div class="rwa-card p-4 h-100 d-flex flex-column justify-content-between">
+                <div>
+                  <div class="d-flex align-items-center justify-content-between mb-3">
+                    <span class="badge-rwa badge-maintenance">Helpdesk SLA</span>
+                    <i class="bi bi-tools fs-4 text-gold"></i>
+                  </div>
+                  <div class="small text-muted-rwa mb-1">Active Service Tickets</div>
+                  <div class="h2 mb-1" style="font-family: var(--font-mono);">01 Open</div>
+                  <p class="small text-muted-rwa mb-3">Avg. resolution time across campus: 45 mins</p>
+                </div>
+                <button type="button" class="btn-rwa-outline btn-sm-rwa w-100 justify-content-center" data-dash-jump="complaints">
+                  <i class="bi bi-chat-square-dots"></i>
+                  <span>Raise Complaint</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-xl-7">
+              <div class="rwa-card p-4 h-100">
+                <div class="d-flex align-items-center justify-content-between mb-3">
+                  <h2 class="h5 mb-0">Quick Self-Service Actions</h2>
+                  <span class="small text-muted-rwa">Resident Unit B-704</span>
+                </div>
+                <div class="d-flex flex-column gap-3">
+                  <div class="p-3 rounded-3 border bg-surface d-flex flex-wrap align-items-center justify-content-between gap-2">
+                    <div class="d-flex align-items-center gap-3">
+                      <div class="pillar-icon mb-0"><i class="bi bi-cash-coin"></i></div>
+                      <div>
+                        <h6 class="mb-0">Clear Quarterly CAM Invoice</h6>
+                        <p class="small text-muted-rwa mb-0">Instant digital receipt &amp; ledger update</p>
+                      </div>
+                    </div>
+                    <button type="button" class="btn-rwa-primary btn-sm-rwa" data-dash-jump="maintenance">Open Billing</button>
+                  </div>
+
+                  <div class="p-3 rounded-3 border bg-surface d-flex flex-wrap align-items-center justify-content-between gap-2">
+                    <div class="d-flex align-items-center gap-3">
+                      <div class="pillar-icon mb-0"><i class="bi bi-calendar2-week"></i></div>
+                      <div>
+                        <h6 class="mb-0">Reserve Banquet Hall / Sports Courts</h6>
+                        <p class="small text-muted-rwa mb-0">Check hourly availability &amp; confirm slot</p>
+                      </div>
+                    </div>
+                    <button type="button" class="btn-rwa-outline btn-sm-rwa" data-dash-jump="clubhouse">Reserve Slot</button>
+                  </div>
+
+                  <div class="p-3 rounded-3 border bg-surface d-flex flex-wrap align-items-center justify-content-between gap-2">
+                    <div class="d-flex align-items-center gap-3">
+                      <div class="pillar-icon mb-0"><i class="bi bi-wrench-adjustable"></i></div>
+                      <div>
+                        <h6 class="mb-0">Log Plumbing, Electrical or Security Issue</h6>
+                        <p class="small text-muted-rwa mb-0">Dispatched directly to RWA Maintenance Desk</p>
+                      </div>
+                    </div>
+                    <button type="button" class="btn-rwa-outline btn-sm-rwa" data-dash-jump="complaints">Raise Ticket</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-xl-5">
+              <div class="rwa-card p-4 h-100">
+                <h2 class="h5 mb-3">Latest Estate Reminders</h2>
+                <div class="d-flex flex-column gap-3 small">
+                  <div class="p-3 rounded-3 border bg-surface">
+                    <span class="badge-rwa badge-urgent mb-2">Water Supply</span>
+                    <div class="fw-semibold mb-1">Overhead Tank Sanitization – Tower B</div>
+                    <p class="text-muted-rwa mb-0">Scheduled Tuesday 10:30 AM – 01:00 PM. Reserve storage active.</p>
+                  </div>
+                  <div class="p-3 rounded-3 border bg-surface">
+                    <span class="badge-rwa badge-guidelines mb-2">Clubhouse</span>
+                    <div class="fw-semibold mb-1">Guest Pass Pre-Registration Required</div>
+                    <p class="text-muted-rwa mb-0">Weekend swimming pool &amp; badminton slots limit up to 2 accompanied guests per flat.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             PANEL 2: PAY MAINTENANCE
+             ================================================================ -->
+        <section class="d-none" data-dash-panel="maintenance">
+          <div class="row g-4">
+            <div class="col-xl-5">
+              <div class="rwa-card p-4">
+                <div class="d-flex align-items-center justify-content-between mb-3">
+                  <h2 class="h5 mb-0">Maintenance Invoice Summary</h2>
+                  <span class="badge-rwa badge-urgent" id="maintenanceDueBadge">Pending Payment</span>
+                </div>
+
+                <div class="p-3 rounded-3 bg-surface border mb-3">
+                  <div class="small text-muted-rwa">Total Payable (Flat B-704)</div>
+                  <div class="h2 mb-0" id="maintenanceDueAmount" style="font-family: var(--font-mono);">₹6,850</div>
+                </div>
+
+                <ul class="list-unstyled small d-flex flex-column gap-2 mb-4">
+                  <li class="d-flex justify-content-between border-bottom pb-2">
+                    <span>Common Area Maintenance (CAM)</span>
+                    <strong style="font-family: var(--font-mono);">₹4,800</strong>
+                  </li>
+                  <li class="d-flex justify-content-between border-bottom pb-2">
+                    <span>Sinking &amp; Reserve Fund</span>
+                    <strong style="font-family: var(--font-mono);">₹950</strong>
+                  </li>
+                  <li class="d-flex justify-content-between border-bottom pb-2">
+                    <span>DG Backup &amp; Water Charges</span>
+                    <strong style="font-family: var(--font-mono);">₹750</strong>
+                  </li>
+                  <li class="d-flex justify-content-between">
+                    <span>Clubhouse &amp; Amenity Upkeep</span>
+                    <strong style="font-family: var(--font-mono);">₹350</strong>
+                  </li>
+                </ul>
+
+                <form id="payMaintenanceForm" novalidate>
+                  <div class="mb-3">
+                    <label for="payMethodSelect" class="form-label">Select Payment Method *</label>
+                    <select class="form-select" id="payMethodSelect" required>
+                      <option value="">Choose payment mode...</option>
+                      <option value="UPI AutoPay / QR">UPI (GPay / PhonePe / BHIM)</option>
+                      <option value="NetBanking (HDFC/ICICI/SBI)">NetBanking / NEFT Transfer</option>
+                      <option value="Credit / Debit Card">Credit / Debit Card</option>
+                    </select>
+                  </div>
+
+                  <div id="payMaintenanceFeedback" class="d-none mb-3" role="alert"></div>
+
+                  <button type="submit" id="payMaintenanceSubmitBtn" class="btn-rwa-primary w-100 justify-content-center py-2">
+                    <i class="bi bi-shield-check"></i>
+                    <span>Pay ₹6,850 Now</span>
+                  </button>
+                </form>
+              </div>
+            </div>
+
+            <div class="col-xl-7">
+              <div class="rwa-card p-4 h-100">
+                <h2 class="h5 mb-3">Payment Receipt History</h2>
+                <div class="table-responsive">
+                  <table class="table table-hover align-middle small mb-0">
+                    <thead>
+                      <tr>
+                        <th>Receipt ID</th>
+                        <th>Billing Cycle</th>
+                        <th>Paid On</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                      </tr>
+                    </thead>
+                    <tbody id="maintenanceHistoryBody">
+                      <tr>
+                        <td><code>#RCP-8812</code></td>
+                        <td>Q2 Estate Maintenance</td>
+                        <td>05 Jul 2026</td>
+                        <td>₹6,850</td>
+                        <td><span class="badge bg-success-subtle text-success border border-success-subtle">Paid</span></td>
+                      </tr>
+                      <tr>
+                        <td><code>#RCP-8540</code></td>
+                        <td>Q1 Estate Maintenance</td>
+                        <td>04 Apr 2026</td>
+                        <td>₹6,850</td>
+                        <td><span class="badge bg-success-subtle text-success border border-success-subtle">Paid</span></td>
+                      </tr>
+                      <tr>
+                        <td><code>#RCP-8209</code></td>
+                        <td>Annual Deep Cleaning Levy</td>
+                        <td>12 Jan 2026</td>
+                        <td>₹1,200</td>
+                        <td><span class="badge bg-success-subtle text-success border border-success-subtle">Paid</span></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             PANEL 3: BOOK CLUBHOUSE
+             ================================================================ -->
+        <section class="d-none" data-dash-panel="clubhouse">
+          <div class="row g-4">
+            <div class="col-xl-5">
+              <div class="rwa-card p-4">
+                <h2 class="h5 mb-1">Reserve Clubhouse Facility</h2>
+                <p class="small text-muted-rwa mb-3">Book sports courts, lounge meeting pods, or the banquet hall for Flat B-704.</p>
+
+                <form id="bookClubhouseForm" novalidate>
+                  <div class="mb-3">
+                    <label for="dashClubFacility" class="form-label">Select Amenity *</label>
+                    <select class="form-select" id="dashClubFacility" required>
+                      <option value="">Choose clubhouse space...</option>
+                      <option value="Sovereign Banquet Hall (Main)">Sovereign Banquet Hall (Main)</option>
+                      <option value="Indoor Badminton Court 1">Indoor Badminton Court 1</option>
+                      <option value="Clubhouse Co-Working Pod">Clubhouse Co-Working Pod</option>
+                      <option value="Private Mini-Theatre (18 Seats)">Private Mini-Theatre (18 Seats)</option>
+                      <option value="Rooftop Lawn Barbecue Deck">Rooftop Lawn Barbecue Deck</option>
+                    </select>
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="dashClubDate" class="form-label">Preferred Date *</label>
+                    <input type="date" class="form-control" id="dashClubDate" required>
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="dashClubSlot" class="form-label">Time Slot *</label>
+                    <select class="form-select" id="dashClubSlot" required>
+                      <option value="">Choose time slot...</option>
+                      <option value="07:00 AM – 08:30 AM">07:00 AM – 08:30 AM</option>
+                      <option value="10:00 AM – 01:00 PM">10:00 AM – 01:00 PM</option>
+                      <option value="04:30 PM – 06:00 PM">04:30 PM – 06:00 PM</option>
+                      <option value="07:00 PM – 10:00 PM">07:00 PM – 10:00 PM</option>
+                    </select>
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="dashClubGuests" class="form-label">Expected Attendees</label>
+                    <input type="number" class="form-control" id="dashClubGuests" min="1" max="120" value="4" placeholder="Number of residents/guests">
+                  </div>
+
+                  <div id="bookClubhouseFeedback" class="d-none mb-3" role="alert"></div>
+
+                  <button type="submit" class="btn-rwa-primary w-100 justify-content-center py-2">
+                    <i class="bi bi-calendar-check"></i>
+                    <span>Confirm Facility Booking</span>
+                  </button>
+                </form>
+              </div>
+            </div>
+
+            <div class="col-xl-7">
+              <div class="rwa-card p-4 h-100">
+                <h2 class="h5 mb-3">My Clubhouse Reservations</h2>
+                <div class="table-responsive">
+                  <table class="table table-hover align-middle small mb-0">
+                    <thead>
+                      <tr>
+                        <th>Facility</th>
+                        <th>Date &amp; Slot</th>
+                        <th>Guests</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                      </tr>
+                    </thead>
+                    <tbody id="clubhouseBookingsBody">
+                      <tr>
+                        <td class="fw-semibold">Indoor Badminton Court 1</td>
+                        <td>Sat, 21 Nov • 07:00 AM – 08:30 AM</td>
+                        <td>4</td>
+                        <td><span class="badge bg-success-subtle text-success border border-success-subtle">Confirmed</span></td>
+                        <td><button type="button" class="btn btn-sm btn-outline-danger py-0 px-2 dash-cancel-booking">Cancel</button></td>
+                      </tr>
+                      <tr>
+                        <td class="fw-semibold">Sovereign Banquet Hall</td>
+                        <td>Sun, 29 Nov • 07:00 PM – 10:00 PM</td>
+                        <td>45</td>
+                        <td><span class="badge bg-success-subtle text-success border border-success-subtle">Confirmed</span></td>
+                        <td><button type="button" class="btn btn-sm btn-outline-danger py-0 px-2 dash-cancel-booking">Cancel</button></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             PANEL 4: RAISE COMPLAINT
+             ================================================================ -->
+        <section class="d-none" data-dash-panel="complaints">
+          <div class="row g-4">
+            <div class="col-xl-5">
+              <div class="rwa-card p-4">
+                <h2 class="h5 mb-1">Raise Estate Helpdesk Complaint</h2>
+                <p class="small text-muted-rwa mb-3">Submit maintenance, plumbing, electrical, or security requests directly to our Estate Manager.</p>
+
+                <form id="raiseComplaintForm" novalidate>
+                  <div class="mb-3">
+                    <label for="dashCompCategory" class="form-label">Complaint Category *</label>
+                    <select class="form-select" id="dashCompCategory" required>
+                      <option value="">Select category...</option>
+                      <option value="Plumbing & Water Supply">Plumbing &amp; Water Supply</option>
+                      <option value="Electrical & DG Backup">Electrical &amp; DG Backup</option>
+                      <option value="Lift & Common Corridor">Lift &amp; Common Corridor</option>
+                      <option value="Security & Visitor Gate">Security &amp; Visitor Gate</option>
+                      <option value="Housekeeping & Waste">Housekeeping &amp; Waste</option>
+                      <option value="Parking & EV Bay">Parking &amp; EV Bay</option>
+                    </select>
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="dashCompPriority" class="form-label">Priority Level</label>
+                    <select class="form-select" id="dashCompPriority">
+                      <option value="Standard (24h SLA)">Standard (24h SLA)</option>
+                      <option value="High Priority (4h SLA)">High Priority (4h SLA)</option>
+                      <option value="Urgent Safety / Leak (1h SLA)">Urgent Safety / Leak (1h SLA)</option>
+                    </select>
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="dashCompSubject" class="form-label">Short Issue Title *</label>
+                    <input type="text" class="form-control" id="dashCompSubject" placeholder="e.g., Utility balcony drain blockage" required>
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="dashCompDesc" class="form-label">Detailed Description *</label>
+                    <textarea class="form-control" id="dashCompDesc" rows="3" placeholder="Mention tower wing, floor, preferred technician visit time..." required></textarea>
+                  </div>
+
+                  <div id="raiseComplaintFeedback" class="d-none mb-3" role="alert"></div>
+
+                  <button type="submit" class="btn-rwa-primary w-100 justify-content-center py-2">
+                    <i class="bi bi-send-check"></i>
+                    <span>Submit Complaint Ticket</span>
+                  </button>
+                </form>
+              </div>
+            </div>
+
+            <div class="col-xl-7">
+              <div class="rwa-card p-4 h-100">
+                <h2 class="h5 mb-3">Raised Complaints Tracker</h2>
+                <div class="table-responsive">
+                  <table class="table table-hover align-middle small mb-0">
+                    <thead>
+                      <tr>
+                        <th>Ticket ID</th>
+                        <th>Category &amp; Subject</th>
+                        <th>Priority</th>
+                        <th>Status</th>
+                      </tr>
+                    </thead>
+                    <tbody id="complaintsTrackerBody">
+                      <tr>
+                        <td><code>#CMP-4012</code></td>
+                        <td><strong>Plumbing &amp; Water Supply</strong><br><span class="text-muted-rwa">Low hot water pressure in master bath</span></td>
+                        <td><span class="badge bg-warning-subtle text-warning-emphasis border border-warning-subtle">High</span></td>
+                        <td><span class="badge bg-primary-subtle text-primary border border-primary-subtle">In Progress</span></td>
+                      </tr>
+                      <tr>
+                        <td><code>#CMP-3968</code></td>
+                        <td><strong>Parking &amp; EV Bay</strong><br><span class="text-muted-rwa">Basement B2 Bay 14 EV RFID pairing</span></td>
+                        <td><span class="badge bg-secondary-subtle text-secondary">Standard</span></td>
+                        <td><span class="badge bg-success-subtle text-success border border-success-subtle">Resolved</span></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

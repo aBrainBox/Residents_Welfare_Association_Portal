@@ -7,9 +7,10 @@
   "use strict";
 
   const THEME_STORAGE_KEY = "rwa_portal_theme_v1";
+  const DIR_STORAGE_KEY = "rwa_portal_dir_v1";
 
   /* ------------------------------------------------------------------------
-     1. THEME MANAGEMENT (LIGHT / DARK WITH LOCALSTORAGE)
+     1. THEME & RTL MANAGEMENT (WITH LOCALSTORAGE)
      ------------------------------------------------------------------------ */
   function getInitialTheme() {
     try {
@@ -19,6 +20,16 @@
       // ignore storage errors
     }
     return "light";
+  }
+
+  function getInitialDir() {
+    try {
+      const saved = localStorage.getItem(DIR_STORAGE_KEY);
+      if (saved === "rtl" || saved === "ltr") return saved;
+    } catch (e) {
+      // ignore
+    }
+    return "ltr";
   }
 
   function applyTheme(theme) {
@@ -40,12 +51,26 @@
     });
   }
 
+  function applyDir(dir) {
+    document.documentElement.setAttribute("dir", dir);
+    document.querySelectorAll("[data-rtl-toggle]").forEach((btn) => {
+      btn.textContent = "RTL";
+      btn.setAttribute("aria-pressed", dir === "rtl" ? "true" : "false");
+      btn.setAttribute(
+        "title",
+        dir === "rtl" ? "Switch to LTR Layout" : "Switch to RTL Layout"
+      );
+    });
+  }
+
   // Apply immediately on script load
   applyTheme(getInitialTheme());
+  applyDir(getInitialDir());
 
   document.addEventListener("DOMContentLoaded", function () {
     // Re-sync toggle buttons after DOM ready
     applyTheme(document.documentElement.getAttribute("data-theme") || "light");
+    applyDir(document.documentElement.getAttribute("dir") || "ltr");
 
     document.querySelectorAll("[data-theme-toggle]").forEach((btn) => {
       btn.addEventListener("click", function () {
@@ -60,11 +85,31 @@
       });
     });
 
+    document.querySelectorAll("[data-rtl-toggle]").forEach((btn) => {
+      btn.addEventListener("click", function () {
+        const current = document.documentElement.getAttribute("dir") || "ltr";
+        const next = current === "rtl" ? "ltr" : "rtl";
+        try {
+          localStorage.setItem(DIR_STORAGE_KEY, next);
+        } catch (e) {
+          // ignore
+        }
+        applyDir(next);
+      });
+    });
+
     /* ----------------------------------------------------------------------
-       2. STICKY NAVBAR & DROPDOWN ENHANCEMENTS
+       2. FIXED NAVBAR BODY PADDING, SCROLL SHADOW & DROPDOWN ENHANCEMENTS
        ---------------------------------------------------------------------- */
     const navbar = document.querySelector(".rwa-navbar");
+    function syncNavbarPadding() {
+      if (navbar && document.body.classList.contains("has-fixed-navbar")) {
+        document.body.style.paddingTop = navbar.offsetHeight + "px";
+      }
+    }
     if (navbar) {
+      syncNavbarPadding();
+      window.addEventListener("resize", syncNavbarPadding);
       window.addEventListener(
         "scroll",
         function () {
@@ -714,6 +759,210 @@
         });
       } catch (e) {
         // fallback silently
+      }
+    }
+    /* ----------------------------------------------------------------------
+       12. RESIDENT DASHBOARD INTERACTIONS (MAINTENANCE, CLUBHOUSE, COMPLAINTS)
+       ---------------------------------------------------------------------- */
+    const dashRoot = document.getElementById("residentDashboardRoot");
+    if (dashRoot) {
+      const sidebar = document.getElementById("dashSidebar");
+      const backdrop = document.getElementById("dashBackdrop");
+      const sidebarToggle = document.getElementById("dashSidebarToggle");
+      const navBtns = dashRoot.querySelectorAll("[data-dash-target]");
+      const panels = dashRoot.querySelectorAll("[data-dash-panel]");
+      const topbarTitle = document.getElementById("dashTopbarTitle");
+
+      function closeMobileSidebar() {
+        if (sidebar) sidebar.classList.remove("open");
+        if (backdrop) backdrop.classList.remove("show");
+      }
+
+      if (sidebarToggle) {
+        sidebarToggle.addEventListener("click", function () {
+          if (sidebar) sidebar.classList.toggle("open");
+          if (backdrop) backdrop.classList.toggle("show");
+        });
+      }
+
+      if (backdrop) {
+        backdrop.addEventListener("click", closeMobileSidebar);
+      }
+
+      function switchDashSection(targetId, labelText) {
+        navBtns.forEach((b) => {
+          if (b.getAttribute("data-dash-target") === targetId) {
+            b.classList.add("active");
+          } else {
+            b.classList.remove("active");
+          }
+        });
+        panels.forEach((p) => {
+          if (p.getAttribute("data-dash-panel") === targetId) {
+            p.classList.remove("d-none");
+          } else {
+            p.classList.add("d-none");
+          }
+        });
+        if (topbarTitle && labelText) {
+          topbarTitle.textContent = labelText;
+        }
+        closeMobileSidebar();
+      }
+
+      navBtns.forEach((btn) => {
+        btn.addEventListener("click", function () {
+          const target = this.getAttribute("data-dash-target");
+          const label = this.getAttribute("data-dash-title") || this.textContent.trim();
+          switchDashSection(target, label);
+        });
+      });
+
+      // Quick action jump buttons inside Overview
+      dashRoot.querySelectorAll("[data-dash-jump]").forEach((btn) => {
+        btn.addEventListener("click", function () {
+          const target = this.getAttribute("data-dash-jump");
+          const matchingNav = dashRoot.querySelector('[data-dash-target="' + target + '"]');
+          const label = matchingNav ? matchingNav.getAttribute("data-dash-title") : "";
+          switchDashSection(target, label);
+        });
+      });
+
+      // 12a. Pay Maintenance Form
+      const payForm = document.getElementById("payMaintenanceForm");
+      if (payForm) {
+        payForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+          const method = document.getElementById("payMethodSelect")?.value || "UPI";
+          const feedback = document.getElementById("payMaintenanceFeedback");
+          const dueBadge = document.getElementById("maintenanceDueBadge");
+          const dueAmount = document.getElementById("maintenanceDueAmount");
+          const overviewDue = document.getElementById("overviewDueAmount");
+          const paySubmitBtn = document.getElementById("payMaintenanceSubmitBtn");
+          const historyBody = document.getElementById("maintenanceHistoryBody");
+          const txnId = "TXN-AC-" + Math.floor(100000 + Math.random() * 900000);
+
+          if (dueBadge) {
+            dueBadge.className = "badge-rwa badge-guidelines";
+            dueBadge.textContent = "Paid • Nov 2026";
+          }
+          if (dueAmount) dueAmount.textContent = "₹0.00";
+          if (overviewDue) overviewDue.textContent = "₹0";
+          if (paySubmitBtn) {
+            paySubmitBtn.disabled = true;
+            paySubmitBtn.innerHTML = '<i class="bi bi-check-circle-fill"></i><span>November Maintenance Paid</span>';
+          }
+          if (historyBody) {
+            const row = document.createElement("tr");
+            row.innerHTML =
+              '<td class="font-mono-code">' + txnId + '</td>' +
+              '<td>Nov 2026 Monthly CAM</td>' +
+              '<td>Today</td>' +
+              '<td>' + method + '</td>' +
+              '<td class="fw-bold">₹6,850</td>' +
+              '<td><span class="badge-rwa badge-guidelines">Paid</span></td>';
+            historyBody.prepend(row);
+          }
+          if (feedback) {
+            feedback.innerHTML =
+              '<div class="alert alert-success small mb-0">' +
+              '<i class="bi bi-check-circle-fill me-2"></i>' +
+              '<strong>Sample Receipt Generated (' + txnId + '):</strong> ₹6,850 paid via <strong>' + method + '</strong> for Tower B, Flat 904. (Frontend UI simulation)' +
+              '</div>';
+            feedback.classList.remove("d-none");
+          }
+        });
+      }
+
+      // 12b. Book Clubhouse Form
+      const bookForm = document.getElementById("bookClubhouseForm");
+      if (bookForm) {
+        bookForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+          const facility = document.getElementById("dashClubFacility")?.value;
+          const dateVal = document.getElementById("dashClubDate")?.value;
+          const slotVal = document.getElementById("dashClubSlot")?.value;
+          const guests = document.getElementById("dashClubGuests")?.value || "2";
+          const feedback = document.getElementById("bookClubhouseFeedback");
+          const bookingsBody = document.getElementById("clubhouseBookingsBody");
+
+          if (!facility || !dateVal || !slotVal) return;
+
+          const ref = "BK-" + Math.floor(1000 + Math.random() * 9000);
+          if (bookingsBody) {
+            const tr = document.createElement("tr");
+            tr.innerHTML =
+              '<td class="font-mono-code">' + ref + '</td>' +
+              '<td class="fw-semibold">' + facility + '</td>' +
+              '<td>' + dateVal + '</td>' +
+              '<td>' + slotVal + '</td>' +
+              '<td>' + guests + '</td>' +
+              '<td><span class="badge-rwa badge-guidelines">Confirmed</span></td>' +
+              '<td class="text-end"><button type="button" class="btn btn-sm btn-outline-danger py-0 px-2 dash-cancel-booking">Cancel</button></td>';
+            bookingsBody.prepend(tr);
+          }
+          if (feedback) {
+            feedback.innerHTML =
+              '<div class="alert alert-success small mb-0">' +
+              '<i class="bi bi-calendar-check-fill me-2"></i>' +
+              '<strong>Booking Confirmed (' + ref + '):</strong> ' + facility + ' reserved on ' + dateVal + ' (' + slotVal + ').' +
+              '</div>';
+            feedback.classList.remove("d-none");
+          }
+          bookForm.reset();
+        });
+
+        document.addEventListener("click", function (e) {
+          const cancelBtn = e.target.closest(".dash-cancel-booking");
+          if (!cancelBtn) return;
+          const row = cancelBtn.closest("tr");
+          if (row) {
+            const statusCell = row.querySelector("td:nth-child(6)");
+            if (statusCell) {
+              statusCell.innerHTML = '<span class="badge-rwa badge-urgent">Cancelled</span>';
+            }
+            cancelBtn.remove();
+          }
+        });
+      }
+
+      // 12c. Raise Complaint Form
+      const complaintForm = document.getElementById("raiseComplaintForm");
+      if (complaintForm) {
+        complaintForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+          const cat = document.getElementById("dashCompCategory")?.value;
+          const prio = document.getElementById("dashCompPriority")?.value || "Normal";
+          const subj = document.getElementById("dashCompSubject")?.value.trim();
+          const desc = document.getElementById("dashCompDesc")?.value.trim();
+          const feedback = document.getElementById("raiseComplaintFeedback");
+          const compBody = document.getElementById("complaintsTrackerBody");
+
+          if (!cat || !subj || !desc) return;
+
+          const ticketId = "CMP-" + Math.floor(2100 + Math.random() * 800);
+          const badgeClass = prio === "Urgent" ? "badge-urgent" : "badge-maintenance";
+          if (compBody) {
+            const tr = document.createElement("tr");
+            tr.innerHTML =
+              '<td class="font-mono-code">' + ticketId + '</td>' +
+              '<td>' + cat + '</td>' +
+              '<td class="fw-semibold">' + subj + '</td>' +
+              '<td><span class="badge-rwa ' + badgeClass + '">' + prio + '</span></td>' +
+              '<td>Today</td>' +
+              '<td><span class="badge-rwa badge-security">Assigned</span></td>';
+            compBody.prepend(tr);
+          }
+          if (feedback) {
+            feedback.innerHTML =
+              '<div class="alert alert-success small mb-0">' +
+              '<i class="bi bi-ticket-detailed-fill me-2"></i>' +
+              '<strong>Ticket Logged (' + ticketId + '):</strong> Your <em>' + cat + '</em> complaint has been routed to the Estate Helpdesk. (Frontend UI simulation)' +
+              '</div>';
+            feedback.classList.remove("d-none");
+          }
+          complaintForm.reset();
+        });
       }
     }
   });

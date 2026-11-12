@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Community Events &amp; Celebrations | The Aurelia Crest RWA Portal</title>
   <meta name="description" content="Explore upcoming community events, cultural festivals, sports competitions, children's workshops, and Residents' General Body Meetings at The Aurelia Crest.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,25 +19,9 @@
   <!-- Custom CSS -->
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body>
+<body class="has-fixed-navbar">
 
-  <!-- Top Bar -->
-  <div class="rwa-topbar d-none d-lg-block">
-    <div class="container d-flex align-items-center justify-content-between">
-      <div class="d-flex align-items-center gap-4">
-        <span><span class="status-dot me-2"></span><strong>Cultural Subcommittee:</strong> Winter Carnival Stall Registrations Open</span>
-        <span class="text-white-50">|</span>
-        <span><i class="bi bi-telephone text-warning me-1"></i>Events Desk: <a href="tel:+918041208825" class="fw-semibold">+91 80 4120 8825 (Ext. 308)</a></span>
-      </div>
-      <div class="d-flex align-items-center gap-3">
-        <span><i class="bi bi-info-circle me-1"></i>Editable Sample Community Events</span>
-        <span class="text-white-50">|</span>
-        <a href="mailto:events@aureliacrest-rwa.org">events@aureliacrest-rwa.org</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Mandatory Sticky Navbar -->
+  <!-- Mandatory Fixed Navbar -->
   <header class="rwa-navbar">
     <div class="container">
       <nav class="navbar navbar-expand-xl p-0" aria-label="Main Navigation">
@@ -49,6 +34,7 @@
         </a>
 
         <div class="d-flex align-items-center gap-2 d-xl-none">
+          <button type="button" class="rtl-toggle-btn" data-rtl-toggle aria-label="Toggle RTL layout">RTL</button>
           <button type="button" class="theme-toggle-btn" data-theme-toggle aria-label="Toggle theme">
             <i class="bi bi-moon-stars-fill"></i>
           </button>
@@ -79,32 +65,30 @@
               </ul>
             </li>
             <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
               <a class="nav-link" href="facilities.html">Facilities</a>
             </li>
             <li class="nav-item">
               <a class="nav-link active" href="events.html">Events</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="about.html">About</a>
-            </li>
-            <li class="nav-item">
               <a class="nav-link" href="contact.html">Contact</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="login.html">Login</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="signup.html">Sign Up</a>
+              <a class="nav-link" href="dashboard.html">Dashboard</a>
             </li>
           </ul>
 
           <div class="navbar-actions">
+            <button type="button" class="rtl-toggle-btn d-none d-xl-inline-flex" data-rtl-toggle aria-label="Toggle RTL layout">RTL</button>
             <button type="button" class="theme-toggle-btn d-none d-xl-inline-flex" data-theme-toggle aria-label="Toggle color theme">
               <i class="bi bi-moon-stars-fill"></i>
             </button>
-            <a href="contact.html#enquiry-form" class="btn-rwa-primary btn-sm-rwa">
-              <i class="bi bi-chat-left-text"></i>
-              <span>Resident Enquiry</span>
+            <a href="signup.html" class="btn-rwa-primary btn-sm-rwa">
+              <i class="bi bi-person-plus"></i>
+              <span>Sign Up</span>
             </a>
           </div>
         </div>
@@ -143,14 +127,14 @@
 
         <div class="facility-editorial-row">
           <div class="row g-0">
-            <div class="col-lg-6 position-relative">
-              <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1200&q=85" alt="Aurelia Grand Winter Carnival" class="facility-editorial-img">
+            <div class="col-xl-6 position-relative">
+              <img src="assets/img/community-carnival.jpg" alt="Aurelia Grand Winter Carnival" class="facility-editorial-img">
               <div class="event-date-badge" style="top: 1.25rem; left: 1.25rem; padding: 0.65rem 1rem;">
                 <span class="day fs-2">28</span>
                 <span class="month">NOV 2026</span>
               </div>
             </div>
-            <div class="col-lg-6 p-4 p-xl-5 d-flex flex-column justify-content-between">
+            <div class="col-xl-6 p-4 p-xl-5 d-flex flex-column justify-content-between">
               <div>
                 <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
                   <span class="badge-rwa badge-events">Community Festivals</span>
@@ -229,12 +213,12 @@
         </div>
 
         <!-- Events Grid -->
-        <div class="row g-4">
+        <div class="row g-4 justify-content-center">
           <!-- Event 1: Community Festivals -->
-          <div class="col-md-6 col-lg-4" data-event-category="Community Festivals">
+          <div class="col-md-6 col-xl-4" data-event-category="Community Festivals">
             <article class="event-card">
               <div class="event-img-wrap">
-                <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=800&q=80" alt="Aurelia Grand Winter Carnival" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=800&q=80" alt="Aurelia Grand Winter Carnival" loading="lazy">
                 <div class="event-date-badge">
                   <span class="day">28</span>
                   <span class="month">NOV</span>
@@ -259,10 +243,10 @@
           </div>
 
           <!-- Event 2: Sports Competitions -->
-          <div class="col-md-6 col-lg-4" data-event-category="Sports Competitions">
+          <div class="col-md-6 col-xl-4" data-event-category="Sports Competitions">
             <article class="event-card">
               <div class="event-img-wrap">
-                <img src="https://images.unsplash.com/photo-1526676037777-05a232554f77?auto=format&fit=crop&w=800&q=80" alt="Inter-Tower Badminton League" loading="lazy">
+                <img src="assets/img/sports-badminton.jpg" alt="Inter-Tower Badminton League" loading="lazy">
                 <div class="event-date-badge">
                   <span class="day">05</span>
                   <span class="month">DEC</span>
@@ -287,10 +271,10 @@
           </div>
 
           <!-- Event 3: Cultural Celebrations -->
-          <div class="col-md-6 col-lg-4" data-event-category="Cultural Celebrations">
+          <div class="col-md-6 col-xl-4" data-event-category="Cultural Celebrations">
             <article class="event-card">
               <div class="event-img-wrap">
-                <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=80" alt="Classical Music Under the Stars" loading="lazy">
+                <img src="assets/img/cultural-baithak.jpg" alt="Classical Music Under the Stars" loading="lazy">
                 <div class="event-date-badge">
                   <span class="day">12</span>
                   <span class="month">DEC</span>
@@ -315,10 +299,10 @@
           </div>
 
           <!-- Event 4: Children's Activities -->
-          <div class="col-md-6 col-lg-4" data-event-category="Children's Activities">
+          <div class="col-md-6 col-xl-4" data-event-category="Children's Activities">
             <article class="event-card">
               <div class="event-img-wrap">
-                <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80" alt="Junior Astronomers Stargazing" loading="lazy">
+                <img src="assets/img/kids-workshop.jpg" alt="Junior Astronomers Stargazing" loading="lazy">
                 <div class="event-date-badge">
                   <span class="day">19</span>
                   <span class="month">DEC</span>
@@ -343,10 +327,10 @@
           </div>
 
           <!-- Event 5: Residents' Meetings -->
-          <div class="col-md-6 col-lg-4" data-event-category="Residents' Meetings">
+          <div class="col-md-6 col-xl-4" data-event-category="Residents' Meetings">
             <article class="event-card">
               <div class="event-img-wrap">
-                <img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=800&q=80" alt="Quarterly General Body Meeting" loading="lazy">
+                <img src="assets/img/resident-qgbm.jpg" alt="Quarterly General Body Meeting" loading="lazy">
                 <div class="event-date-badge">
                   <span class="day">22</span>
                   <span class="month">NOV</span>
@@ -371,7 +355,7 @@
           </div>
 
           <!-- Event 6: Community Festivals / Senior Wellness -->
-          <div class="col-md-6 col-lg-4" data-event-category="Community Festivals">
+          <div class="col-md-6 col-xl-4" data-event-category="Community Festivals">
             <article class="event-card">
               <div class="event-img-wrap">
                 <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80" alt="Senior Citizens Wellness Camp" loading="lazy">
@@ -429,11 +413,11 @@
           </div>
         </div>
 
-        <div class="row g-4">
-          <div class="col-md-6 col-lg-3">
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-6 col-xl-3">
             <div class="facility-card">
               <div class="facility-img-wrap" style="height: 190px;">
-                <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=700&q=80" alt="Sharad Cultural Utsav" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=700&q=80" alt="Sharad Cultural Utsav" loading="lazy">
                 <span class="facility-hours-pill">Oct 2026 • 620+ Attendees</span>
               </div>
               <div class="facility-body">
@@ -446,7 +430,7 @@
             </div>
           </div>
 
-          <div class="col-md-6 col-lg-3">
+          <div class="col-md-6 col-xl-3">
             <div class="facility-card">
               <div class="facility-img-wrap" style="height: 190px;">
                 <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=700&q=80" alt="Monsoon Plantation Drive" loading="lazy">
@@ -462,7 +446,7 @@
             </div>
           </div>
 
-          <div class="col-md-6 col-lg-3">
+          <div class="col-md-6 col-xl-3">
             <div class="facility-card">
               <div class="facility-img-wrap" style="height: 190px;">
                 <img src="https://images.unsplash.com/photo-1529699211952-734e80c4d42b?auto=format&fit=crop&w=700&q=80" alt="Monsoon Junior Chess Open" loading="lazy">
@@ -478,7 +462,7 @@
             </div>
           </div>
 
-          <div class="col-md-6 col-lg-3">
+          <div class="col-md-6 col-xl-3">
             <div class="facility-card">
               <div class="facility-img-wrap" style="height: 190px;">
                 <img src="https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&fit=crop&w=700&q=80" alt="Fire and Evacuation Mock Drill" loading="lazy">
@@ -506,8 +490,8 @@
           <div class="d-flex align-items-center gap-3 mb-3">
             <div class="brand-crest">AC</div>
             <div>
-              <span class="brand-text-main text-white">The Aurelia Crest</span>
-              <span class="brand-text-sub text-white-50">Residents Welfare Association</span>
+              <span class="brand-text-main">The Aurelia Crest</span>
+              <span class="brand-text-sub">Residents Welfare Association</span>
             </div>
           </div>
           <p class="mb-3">
@@ -526,9 +510,9 @@
           <ul class="footer-links">
             <li><a href="index.html">Home 1 (Classic)</a></li>
             <li><a href="home-2.html">Home 2 (Editorial)</a></li>
+            <li><a href="about.html">About &amp; Committee</a></li>
             <li><a href="facilities.html">Facilities Showcase</a></li>
             <li><a href="events.html">Community Events</a></li>
-            <li><a href="about.html">About &amp; Committee</a></li>
             <li><a href="contact.html">Contact &amp; Enquiry</a></li>
           </ul>
         </div>
@@ -539,7 +523,7 @@
             <li><a href="index.html#community-notices">Notices &amp; Circulars</a></li>
             <li><a href="facilities.html#clubhouse">Clubhouse &amp; Banquet Hall</a></li>
             <li><a href="facilities.html#sports">Sports &amp; Pool Timings</a></li>
-            <li><a href="contact.html#enquiry-form">Maintenance Enquiry</a></li>
+            <li><a href="dashboard.html">Resident Dashboard</a></li>
             <li><a href="login.html">Resident Portal Login</a></li>
             <li><a href="signup.html">New Resident Registration</a></li>
           </ul>
@@ -551,12 +535,12 @@
             <i class="bi bi-geo-alt text-warning me-2"></i>Clubhouse Level G, The Aurelia Crest, Sector 42, Whitefield Boulevard, Bengaluru – 560066
           </p>
           <p class="small mb-2">
-            <i class="bi bi-telephone text-warning me-2"></i><a href="tel:+918041208810" class="text-white-50">+91 80 4120 8810</a>
+            <i class="bi bi-telephone text-warning me-2"></i><a href="tel:+918041208810" class="footer-contact-link">+91 80 4120 8810</a>
           </p>
           <p class="small mb-3">
-            <i class="bi bi-envelope text-warning me-2"></i><a href="mailto:helpdesk@aureliacrest-rwa.org" class="text-white-50">helpdesk@aureliacrest-rwa.org</a>
+            <i class="bi bi-envelope text-warning me-2"></i><a href="mailto:helpdesk@aureliacrest-rwa.org" class="footer-contact-link">helpdesk@aureliacrest-rwa.org</a>
           </p>
-          <a href="contact.html#map-section" class="btn-rwa-light-outline btn-sm-rwa">
+          <a href="contact.html#map-section" class="btn-rwa-outline btn-sm-rwa">
             <i class="bi bi-map"></i>
             <span>View Campus Map</span>
           </a>
@@ -566,9 +550,9 @@
       <div class="footer-bottom d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
         <div>© 2026 The Aurelia Crest Residents Welfare Association. All rights reserved. (Editable Commercial Template)</div>
         <div class="d-flex gap-3">
-          <a href="about.html#governance" class="text-white-50">Community Bylaws</a>
-          <a href="contact.html" class="text-white-50">Emergency Directory</a>
-          <a href="login.html" class="text-white-50">Resident Login</a>
+          <a href="about.html#governance">Community Bylaws</a>
+          <a href="contact.html">Emergency Directory</a>
+          <a href="dashboard.html">Resident Dashboard</a>
         </div>
       </div>
     </div>

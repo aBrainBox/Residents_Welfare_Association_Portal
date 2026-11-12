@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>New Resident Registration | The Aurelia Crest RWA Portal</title>
-  <meta name="description" content="Register your apartment or villa on The Aurelia Crest Residents Welfare Association (RWA) Portal. For homeowners, tenants, and resident family members.">
+  <title>Resident Registration (Sign Up) | The Aurelia Crest RWA Portal</title>
+  <meta name="description" content="Register your apartment flat with The Aurelia Crest Residents Welfare Association (RWA) Portal to access community services, facility bookings, and notices.">
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,323 +15,154 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
 
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+
   <!-- Custom CSS -->
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body>
+<body class="auth-page-body">
 
-  <!-- Mandatory Sticky Navbar -->
-  <header class="rwa-navbar">
-    <div class="container">
-      <nav class="navbar navbar-expand-xl p-0" aria-label="Main Navigation">
-        <a class="navbar-brand-wrap" href="index.html">
+  <main class="auth-card-centered">
+    <div class="auth-form-card">
+      <!-- Brand Identity Top Center -->
+      <div class="text-center mb-4">
+        <a href="index.html" class="d-inline-flex flex-column align-items-center text-decoration-none gap-2">
           <div class="brand-crest">AC</div>
           <div>
-            <span class="brand-text-main">The Aurelia Crest</span>
-            <span class="brand-text-sub">Residents Welfare Association</span>
+            <span class="brand-text-main d-block">The Aurelia Crest</span>
+            <span class="brand-text-sub d-block">Residents Welfare Association</span>
           </div>
         </a>
-
-        <div class="d-flex align-items-center gap-2 d-xl-none">
-          <button type="button" class="theme-toggle-btn" data-theme-toggle aria-label="Toggle theme">
-            <i class="bi bi-moon-stars-fill"></i>
-          </button>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#rwaMainNavbar" aria-controls="rwaMainNavbar" aria-expanded="false" aria-label="Toggle navigation">
-            <i class="bi bi-list fs-4"></i>
-          </button>
-        </div>
-
-        <div class="collapse navbar-collapse" id="rwaMainNavbar">
-          <ul class="navbar-nav mx-auto">
-            <li class="nav-item dropdown">
-              <a class="nav-link dropdown-toggle" href="#" id="homeDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                Home
-              </a>
-              <ul class="dropdown-menu" aria-labelledby="homeDropdown">
-                <li>
-                  <a class="dropdown-item" href="index.html">
-                    <span>Home 1 — Community Portal</span>
-                    <span class="dropdown-badge">Default</span>
-                  </a>
-                </li>
-                <li>
-                  <a class="dropdown-item" href="home-2.html">
-                    <span>Home 2 — Architectural Edition</span>
-                    <span class="dropdown-badge">Editorial</span>
-                  </a>
-                </li>
-              </ul>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="facilities.html">Facilities</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="events.html">Events</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="about.html">About</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="contact.html">Contact</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="login.html">Login</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link active" href="signup.html">Sign Up</a>
-            </li>
-          </ul>
-
-          <div class="navbar-actions">
-            <button type="button" class="theme-toggle-btn d-none d-xl-inline-flex" data-theme-toggle aria-label="Toggle color theme">
-              <i class="bi bi-moon-stars-fill"></i>
-            </button>
-            <a href="contact.html#enquiry-form" class="btn-rwa-primary btn-sm-rwa">
-              <i class="bi bi-chat-left-text"></i>
-              <span>Resident Enquiry</span>
-            </a>
-          </div>
-        </div>
-      </nav>
-    </div>
-  </header>
-
-  <main class="section-padding-sm">
-    <div class="container">
-      <div class="row g-4 align-items-stretch">
-        <!-- Left Split Panel: Community Onboarding Info -->
-        <div class="col-lg-5 d-none d-lg-flex">
-          <div class="auth-visual-panel w-100" style="background-image: linear-gradient(155deg, rgba(9, 19, 36, 0.92) 0%, rgba(15, 30, 54, 0.84) 60%, rgba(15, 30, 54, 0.94) 100%), url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85');">
-            <div>
-              <span class="hero-community-tag">
-                <i class="bi bi-house-heart-fill text-warning"></i>
-                <span>Resident Onboarding • Towers A–F &amp; Villas</span>
-              </span>
-              <h1 class="text-white fs-2 mt-2 mb-3">Join The Aurelia Crest Digital Community.</h1>
-              <p class="text-white-50 small mb-4">
-                Register your residence to receive instant maintenance circulars, pre-authorize guest vehicles, book Clubhouse sports slots, and participate in General Body polls.
-              </p>
-
-              <div class="d-flex flex-column gap-3 small">
-                <div class="d-flex align-items-start gap-2">
-                  <i class="bi bi-check-circle-fill text-warning mt-1"></i>
-                  <span class="text-white"><strong>Homeowners &amp; Co-Owners:</strong> Full QGBM voting notifications and quarterly audit statements.</span>
-                </div>
-                <div class="d-flex align-items-start gap-2">
-                  <i class="bi bi-check-circle-fill text-warning mt-1"></i>
-                  <span class="text-white"><strong>Registered Tenants &amp; Families:</strong> Clubhouse smart-card synchronization, event RSVPs, and MEP helpdesk access.</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="p-3 rounded-3" style="background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.16);">
-              <div class="fw-semibold text-white small mb-1"><i class="bi bi-info-circle text-warning me-1"></i>Move-In Verification Note</div>
-              <div class="text-white-50" style="font-size: 0.78rem;">
-                In a live deployment, new tenant registrations are verified against the Lease Deed / Form-C submitted at the RWA Secretariat.
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Right Split Panel: Resident Registration Form -->
-        <div class="col-lg-7">
-          <div class="auth-form-card">
-            <div class="d-flex align-items-center justify-content-between mb-2">
-              <span class="section-eyebrow mb-0"><i class="bi bi-person-plus-fill"></i> Resident Registration</span>
-              <span class="font-mono-code text-muted">Frontend UI</span>
-            </div>
-            <h2 class="fs-2 mb-1">Create Your Resident Account</h2>
-            <p class="small text-muted mb-4">
-              Complete the details below for your apartment or villa at The Aurelia Crest.
-            </p>
-
-            <form id="residentSignupForm" novalidate>
-              <div class="row g-3">
-                <!-- Full Name -->
-                <div class="col-md-6">
-                  <label for="signupFullName" class="form-label-rwa">Full Name <span class="text-danger">*</span></label>
-                  <input type="text" id="signupFullName" class="form-control-rwa" placeholder="e.g. Ananya Deshmukh" required>
-                </div>
-
-                <!-- Email Address -->
-                <div class="col-md-6">
-                  <label for="signupEmail" class="form-label-rwa">Email Address <span class="text-danger">*</span></label>
-                  <input type="email" id="signupEmail" class="form-control-rwa" placeholder="ananya.d@example.com" required>
-                </div>
-
-                <!-- Mobile Number -->
-                <div class="col-md-6">
-                  <label for="signupMobile" class="form-label-rwa">Mobile Number <span class="text-danger">*</span></label>
-                  <input type="tel" id="signupMobile" class="form-control-rwa" placeholder="+91 98450 67890" required>
-                </div>
-
-                <!-- Residential Block / Tower -->
-                <div class="col-md-6">
-                  <label for="signupTower" class="form-label-rwa">Residential Block / Tower <span class="text-danger">*</span></label>
-                  <select id="signupTower" class="form-select-rwa" required>
-                    <option value="" selected disabled>Select Tower / Block...</option>
-                    <option value="Tower A — Magnolia">Tower A — Magnolia</option>
-                    <option value="Tower B — Cypress">Tower B — Cypress</option>
-                    <option value="Tower C — Cedar">Tower C — Cedar</option>
-                    <option value="Tower D — Sovereign">Tower D — Sovereign</option>
-                    <option value="Tower E — Veranda">Tower E — Veranda</option>
-                    <option value="Tower F — Horizon">Tower F — Horizon</option>
-                    <option value="Garden Villas">Garden Villas (#01 – #24)</option>
-                  </select>
-                </div>
-
-                <!-- Apartment / Flat Number -->
-                <div class="col-md-12">
-                  <label for="signupFlat" class="form-label-rwa">Apartment / Flat Number <span class="text-danger">*</span></label>
-                  <input type="text" id="signupFlat" class="form-control-rwa" placeholder="e.g. Flat 904 (Floor 9) or Villa #09" required>
-                </div>
-
-                <!-- Password -->
-                <div class="col-md-6">
-                  <label for="signupPassword" class="form-label-rwa">Password <span class="text-danger">*</span></label>
-                  <div class="password-field-wrap">
-                    <input type="password" id="signupPassword" class="form-control-rwa pe-5" placeholder="Min. 8 characters" required>
-                    <button type="button" class="password-toggle-btn" data-target="signupPassword" aria-label="Show password">
-                      <i class="bi bi-eye"></i>
-                    </button>
-                  </div>
-                  <div id="passwordStrengthText" class="small text-muted mt-1">Use at least 8 characters with letters &amp; numbers.</div>
-                </div>
-
-                <!-- Confirm Password -->
-                <div class="col-md-6">
-                  <label for="signupConfirmPassword" class="form-label-rwa">Confirm Password <span class="text-danger">*</span></label>
-                  <div class="password-field-wrap">
-                    <input type="password" id="signupConfirmPassword" class="form-control-rwa pe-5" placeholder="Re-enter password" required>
-                    <button type="button" class="password-toggle-btn" data-target="signupConfirmPassword" aria-label="Show confirm password">
-                      <i class="bi bi-eye"></i>
-                    </button>
-                  </div>
-                </div>
-
-                <!-- Terms and Conditions Acceptance -->
-                <div class="col-12">
-                  <div class="form-check">
-                    <input class="form-check-input" type="checkbox" id="signupTerms" required>
-                    <label class="form-check-label small" for="signupTerms">
-                      I confirm that I am a bona fide resident/homeowner of The Aurelia Crest and agree to abide by the <a href="#" data-bs-toggle="modal" data-bs-target="#bylawsModal" class="fw-semibold text-decoration-underline">RWA Community Bylaws, Quiet Hours &amp; Terms of Use</a>. <span class="text-danger">*</span>
-                    </label>
-                  </div>
-                </div>
-
-                <!-- Create Account Button -->
-                <div class="col-12 mt-3">
-                  <button type="submit" class="btn-rwa-primary w-100 py-3">
-                    <i class="bi bi-person-check-fill"></i>
-                    <span>Create Account</span>
-                  </button>
-                </div>
-              </div>
-
-              <div id="signupFormFeedback" class="mt-3 d-none"></div>
-
-              <div class="text-center pt-3 mt-3 border-top small">
-                <span class="text-muted">Already have a verified resident account?</span>
-                <a href="login.html" class="fw-bold ms-1">Login to Resident Portal →</a>
-              </div>
-            </form>
-          </div>
-        </div>
+        <h1 class="h3 mt-3 mb-1">Resident Registration</h1>
+        <p class="small text-muted-rwa mb-0">Create your apartment resident account for RWA portal access</p>
       </div>
+
+      <!-- Registration Form (All inputs on separate lines) -->
+      <form id="residentSignupForm" novalidate>
+        <div class="mb-3">
+          <label for="signupFullName" class="form-label">Full Name *</label>
+          <input type="text" class="form-control" id="signupFullName" placeholder="e.g., Siddharth Menon" required autocomplete="name">
+        </div>
+
+        <div class="mb-3">
+          <label for="signupEmail" class="form-label">Email Address *</label>
+          <input type="email" class="form-control" id="signupEmail" placeholder="name@example.com" required autocomplete="email">
+        </div>
+
+        <div class="mb-3">
+          <label for="signupMobile" class="form-label">Mobile Number *</label>
+          <input type="tel" class="form-control" id="signupMobile" placeholder="+91 98450 00000" required autocomplete="tel">
+        </div>
+
+        <div class="mb-3">
+          <label for="signupTower" class="form-label">Residential Block / Tower *</label>
+          <select class="form-select" id="signupTower" required>
+            <option value="">Select Block / Tower...</option>
+            <option value="Tower A - Cedar">Tower A – Cedar Wing</option>
+            <option value="Tower B - Banyan">Tower B – Banyan Wing</option>
+            <option value="Tower C - Gulmohar">Tower C – Gulmohar Wing</option>
+            <option value="Tower D - Magnolia">Tower D – Magnolia Wing</option>
+          </select>
+        </div>
+
+        <div class="mb-3">
+          <label for="signupFlat" class="form-label">Apartment / Flat Number *</label>
+          <input type="text" class="form-control" id="signupFlat" placeholder="e.g., B-704" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="signupPassword" class="form-label">Password *</label>
+          <div class="password-input-wrap">
+            <input type="password" class="form-control" id="signupPassword" placeholder="Minimum 8 characters" required autocomplete="new-password">
+            <button type="button" class="password-toggle-btn" data-target="signupPassword" aria-label="Show password">
+              <i class="bi bi-eye"></i>
+            </button>
+          </div>
+          <div id="passwordStrengthText" class="small text-muted-rwa mt-1" style="font-size: 0.78rem;">
+            Use at least 8 characters with letters and numbers.
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <label for="signupConfirmPassword" class="form-label">Confirm Password *</label>
+          <div class="password-input-wrap">
+            <input type="password" class="form-control" id="signupConfirmPassword" placeholder="Re-enter your password" required autocomplete="new-password">
+            <button type="button" class="password-toggle-btn" data-target="signupConfirmPassword" aria-label="Show confirm password">
+              <i class="bi bi-eye"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="form-check mb-4">
+          <input class="form-check-input" type="checkbox" id="signupTerms" required>
+          <label class="form-check-label small" for="signupTerms">
+            I confirm that I am a bonafide homeowner or verified tenant of The Aurelia Crest and agree to the
+            <a href="#" data-bs-toggle="modal" data-bs-target="#bylawsModal" class="fw-semibold text-decoration-none text-teal">Community Bylaws &amp; Privacy Guidelines</a>.
+          </label>
+        </div>
+
+        <div id="signupFormFeedback" class="d-none mb-3" role="alert"></div>
+
+        <button type="submit" class="btn-rwa-primary w-100 justify-content-center py-2 mb-3">
+          <i class="bi bi-person-check"></i>
+          <span>Create Account</span>
+        </button>
+      </form>
+
+      <!-- Bottom Social Auth Icons -->
+      <div class="social-auth-divider"><span>Or sign up with</span></div>
+      <div class="d-flex gap-2 mb-3">
+        <button type="button" class="social-auth-btn" aria-label="Sign up with Google">
+          <i class="bi bi-google text-danger"></i>
+          <span>Google</span>
+        </button>
+        <button type="button" class="social-auth-btn" aria-label="Sign up with Apple">
+          <i class="bi bi-apple"></i>
+          <span>Apple</span>
+        </button>
+      </div>
+
+      <p class="small text-center mb-2">
+        Already registered your flat?
+        <a href="login.html" class="fw-semibold text-decoration-none text-teal">Login to Resident Portal</a>
+      </p>
+      <p class="small text-center mb-0">
+        <a href="index.html" class="text-muted-rwa text-decoration-none">
+          <i class="bi bi-arrow-left me-1"></i>Back to Community Home
+        </a>
+      </p>
     </div>
   </main>
 
-  <!-- Community Bylaws Preview Modal -->
+  <!-- Bylaws & Terms Modal -->
   <div class="modal fade" id="bylawsModal" tabindex="-1" aria-labelledby="bylawsModalLabel" aria-hidden="true">
-    <div class="modal-dialog modal-lg modal-dialog-centered">
-      <div class="modal-content modal-content-rwa">
-        <div class="modal-header modal-header-rwa">
-          <h5 class="modal-title" id="bylawsModalLabel">Summary of Aurelia Crest RWA Community Bylaws</h5>
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="bylawsModalLabel">Resident Portal Verification &amp; Community Bylaws</h5>
           <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
         </div>
-        <div class="modal-body modal-body-rwa small">
-          <p><strong>1. Resident Eligibility &amp; Move-In Protocol:</strong> All homeowners and tenants must register their occupancy details and vehicle numbers with the RWA Secretariat.</p>
-          <p><strong>2. Quiet Hours &amp; Renovation Norms:</strong> Interior civil or carpentry work is permitted only Monday–Saturday between 09:30 AM and 05:30 PM (Paused 01:30–02:30 PM).</p>
-          <p><strong>3. Common Areas &amp; Podium Safety:</strong> The Central Podium is a 100% vehicle-free pedestrian zone. Vehicles must be parked strictly in designated basement bays.</p>
-          <p class="mb-0"><strong>4. Waste Segregation:</strong> Daily 3-way segregation (Wet, Dry, Reject/Sanitary) is mandatory across all 420 residences.</p>
+        <div class="modal-body small">
+          <p>
+            <strong>1. Flat Residency Verification:</strong> All resident accounts are verified by the RWA Secretariat against current homeowner deeds or approved tenant lease records on file at Clubhouse Level G.
+          </p>
+          <p>
+            <strong>2. Responsible Portal Conduct:</strong> Resident directories, notices, and event RSVPs are strictly for internal estate communication and must not be used for unauthorized commercial solicitation.
+          </p>
+          <p class="mb-0">
+            <strong>3. Data Privacy:</strong> Contact details are accessible solely to authorized Association office staff and Estate Security Supervisors for emergency alerts and maintenance coordination.
+          </p>
         </div>
-        <div class="modal-footer modal-footer-rwa">
+        <div class="modal-footer">
           <button type="button" class="btn-rwa-primary btn-sm-rwa" data-bs-dismiss="modal">I Understand</button>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- Consistent Footer -->
-  <footer class="rwa-footer">
-    <div class="container">
-      <div class="row g-4">
-        <div class="col-lg-4">
-          <div class="d-flex align-items-center gap-3 mb-3">
-            <div class="brand-crest">AC</div>
-            <div>
-              <span class="brand-text-main text-white">The Aurelia Crest</span>
-              <span class="brand-text-sub text-white-50">Residents Welfare Association</span>
-            </div>
-          </div>
-          <p class="mb-3">
-            Registered under the Karnataka Societies Registration Act (Reg. No. BLR-S42-2019). Dedicated to transparent governance, sustainable living, and community welfare across 420 residences.
-          </p>
-        </div>
-
-        <div class="col-6 col-md-4 col-lg-2">
-          <h5>Portal Navigation</h5>
-          <ul class="footer-links">
-            <li><a href="index.html">Home 1 (Classic)</a></li>
-            <li><a href="home-2.html">Home 2 (Editorial)</a></li>
-            <li><a href="facilities.html">Facilities Showcase</a></li>
-            <li><a href="events.html">Community Events</a></li>
-            <li><a href="about.html">About &amp; Committee</a></li>
-            <li><a href="contact.html">Contact &amp; Enquiry</a></li>
-          </ul>
-        </div>
-
-        <div class="col-6 col-md-4 col-lg-3">
-          <h5>Resident Services</h5>
-          <ul class="footer-links">
-            <li><a href="index.html#community-notices">Notices &amp; Circulars</a></li>
-            <li><a href="facilities.html">Clubhouse &amp; Banquet Hall</a></li>
-            <li><a href="contact.html#enquiry-form">Maintenance Enquiry</a></li>
-            <li><a href="login.html">Resident Portal Login</a></li>
-            <li><a href="signup.html">New Resident Registration</a></li>
-          </ul>
-        </div>
-
-        <div class="col-md-4 col-lg-3">
-          <h5>RWA Secretariat</h5>
-          <p class="small mb-2">
-            <i class="bi bi-geo-alt text-warning me-2"></i>Clubhouse Level G, The Aurelia Crest, Sector 42, Bengaluru – 560066
-          </p>
-          <p class="small mb-2">
-            <i class="bi bi-telephone text-warning me-2"></i><a href="tel:+918041208810" class="text-white-50">+91 80 4120 8810</a>
-          </p>
-          <p class="small mb-0">
-            <i class="bi bi-envelope text-warning me-2"></i><a href="mailto:helpdesk@aureliacrest-rwa.org" class="text-white-50">helpdesk@aureliacrest-rwa.org</a>
-          </p>
-        </div>
-      </div>
-
-      <div class="footer-bottom d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
-        <div>© 2026 The Aurelia Crest Residents Welfare Association. All rights reserved.</div>
-        <div class="d-flex gap-3">
-          <a href="about.html#governance" class="text-white-50">Community Bylaws</a>
-          <a href="contact.html" class="text-white-50">Emergency Directory</a>
-          <a href="login.html" class="text-white-50">Resident Login</a>
-        </div>
-      </div>
-    </div>
-  </footer>
-
   <!-- Scripts -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-  <script src="assets/js/data.js"></script>
   <script src="assets/js/main.js"></script>
 </body>
 </html>
-

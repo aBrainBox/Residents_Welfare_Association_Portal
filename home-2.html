@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Aurelia Crest | Architectural Edition — RWA Portal Home 2</title>
   <meta name="description" content="Editorial and architectural homepage edition for The Aurelia Crest Residents Welfare Association (RWA) Portal. Explore the official circular ledger, amenity zones, and community calendar.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,25 +19,9 @@
   <!-- Custom CSS -->
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body>
+<body class="has-fixed-navbar">
 
-  <!-- Top Community Status Bar -->
-  <div class="rwa-topbar d-none d-lg-block">
-    <div class="container d-flex align-items-center justify-content-between">
-      <div class="d-flex align-items-center gap-4">
-        <span><span class="status-dot me-2"></span><strong>Architectural Edition (Home 2):</strong> Campus Solar Output 1,140 kWh Today</span>
-        <span class="text-white-50">|</span>
-        <span><i class="bi bi-telephone-inbound text-warning me-1"></i>Estate Control Room: <a href="tel:+918041208800" class="fw-semibold">+91 80 4120 8800</a></span>
-      </div>
-      <div class="d-flex align-items-center gap-3">
-        <span><i class="bi bi-file-earmark-check me-1"></i>Q3 Audited Ledger Published</span>
-        <span class="text-white-50">|</span>
-        <a href="mailto:secretariat@aureliacrest-rwa.org">secretariat@aureliacrest-rwa.org</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Mandatory Sticky Navbar -->
+  <!-- Mandatory Fixed Navbar -->
   <header class="rwa-navbar">
     <div class="container">
       <nav class="navbar navbar-expand-xl p-0" aria-label="Main Navigation">
@@ -49,6 +34,7 @@
         </a>
 
         <div class="d-flex align-items-center gap-2 d-xl-none">
+          <button type="button" class="rtl-toggle-btn" data-rtl-toggle aria-label="Toggle RTL layout">RTL</button>
           <button type="button" class="theme-toggle-btn" data-theme-toggle aria-label="Toggle theme">
             <i class="bi bi-moon-stars-fill"></i>
           </button>
@@ -79,32 +65,30 @@
               </ul>
             </li>
             <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
               <a class="nav-link" href="facilities.html">Facilities</a>
             </li>
             <li class="nav-item">
               <a class="nav-link" href="events.html">Events</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="about.html">About</a>
-            </li>
-            <li class="nav-item">
               <a class="nav-link" href="contact.html">Contact</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="login.html">Login</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="signup.html">Sign Up</a>
+              <a class="nav-link" href="dashboard.html">Dashboard</a>
             </li>
           </ul>
 
           <div class="navbar-actions">
+            <button type="button" class="rtl-toggle-btn d-none d-xl-inline-flex" data-rtl-toggle aria-label="Toggle RTL layout">RTL</button>
             <button type="button" class="theme-toggle-btn d-none d-xl-inline-flex" data-theme-toggle aria-label="Toggle color theme">
               <i class="bi bi-moon-stars-fill"></i>
             </button>
-            <a href="contact.html#enquiry-form" class="btn-rwa-primary btn-sm-rwa">
-              <i class="bi bi-chat-left-text"></i>
-              <span>Resident Enquiry</span>
+            <a href="signup.html" class="btn-rwa-primary btn-sm-rwa">
+              <i class="bi bi-person-plus"></i>
+              <span>Sign Up</span>
             </a>
           </div>
         </div>
@@ -129,7 +113,7 @@
         </div>
 
         <div class="row align-items-center g-5">
-          <div class="col-lg-6">
+          <div class="col-xl-6">
             <h1 class="hero-home2-title gsap-hero-fade">
               Where Architectural Tranquility Meets <em>Transparent</em> Community Stewardship.
             </h1>
@@ -166,9 +150,9 @@
             </div>
           </div>
 
-          <div class="col-lg-6">
+          <div class="col-xl-6">
             <div class="hero-home2-frame gsap-hero-fade">
-              <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85" alt="The Aurelia Crest Architectural Courtyard and Pavilion">
+              <img src="assets/img/hero-home2.jpg" alt="The Aurelia Crest Architectural Courtyard and Pavilion">
               <div class="hero-architectural-caption">
                 <div>
                   <div class="fw-bold small">The Central Podium &amp; Pavilion Promenade</div>
@@ -210,7 +194,7 @@
 
         <div class="row g-4">
           <!-- Left Column: Pinned Priority Spotlight Circular -->
-          <div class="col-lg-5">
+          <div class="col-xl-5">
             <div class="p-4 rounded-4 bg-navy h-100 d-flex flex-column justify-content-between border">
               <div>
                 <div class="d-flex align-items-center justify-content-between mb-3">
@@ -257,7 +241,7 @@
           </div>
 
           <!-- Right Column: Chronological Ledger Rows -->
-          <div class="col-lg-7">
+          <div class="col-xl-7">
             <!-- Row 1 -->
             <div class="gazette-ledger-row" data-notice-category="Security">
               <div>
@@ -393,10 +377,10 @@
           <div class="tab-pane fade show active" id="zone1-pane" role="tabpanel" aria-labelledby="zone1-tab">
             <div class="facility-editorial-row">
               <div class="row g-0">
-                <div class="col-lg-6">
-                  <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=85" alt="The Aurelia Pavilion Clubhouse" class="facility-editorial-img">
+                <div class="col-xl-6">
+                  <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1200&q=80" alt="The Aurelia Pavilion Clubhouse Library and Lounge" class="facility-editorial-img">
                 </div>
-                <div class="col-lg-6 p-4 p-xl-5 d-flex flex-column justify-content-between">
+                <div class="col-xl-6 p-4 p-xl-5 d-flex flex-column justify-content-between">
                   <div>
                     <span class="badge-rwa badge-events mb-2">Zone 01 • Social &amp; Cultural Hub</span>
                     <h3 class="fs-2 mb-3">The Aurelia Pavilion Clubhouse &amp; Grand Sapphire Banquet Hall</h3>
@@ -427,10 +411,10 @@
           <div class="tab-pane fade" id="zone2-pane" role="tabpanel" aria-labelledby="zone2-tab">
             <div class="facility-editorial-row">
               <div class="row g-0">
-                <div class="col-lg-6">
-                  <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=1200&q=85" alt="Temperature Controlled Lap Pool and Gym" class="facility-editorial-img">
+                <div class="col-xl-6">
+                  <img src="https://images.unsplash.com/photo-1440558953273-969c107f78a4?auto=format&fit=crop&w=1200&q=80" alt="Temperature Controlled Lap Pool and Gym" class="facility-editorial-img">
                 </div>
-                <div class="col-lg-6 p-4 p-xl-5 d-flex flex-column justify-content-between">
+                <div class="col-xl-6 p-4 p-xl-5 d-flex flex-column justify-content-between">
                   <div>
                     <span class="badge-rwa badge-security mb-2">Zone 02 • Wellness &amp; Aquatics</span>
                     <h3 class="fs-2 mb-3">25m Ozone Lap Pool &amp; Pulse Strength Studio</h3>
@@ -461,10 +445,10 @@
           <div class="tab-pane fade" id="zone3-pane" role="tabpanel" aria-labelledby="zone3-tab">
             <div class="facility-editorial-row">
               <div class="row g-0">
-                <div class="col-lg-6">
-                  <img src="https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?auto=format&fit=crop&w=1200&q=85" alt="Sports Courts and Indoor Arena" class="facility-editorial-img">
+                <div class="col-xl-6">
+                  <img src="https://images.unsplash.com/photo-1761404984667-16d6c9158c59?auto=format&fit=crop&w=1200&q=80" alt="Outdoor Tennis and Sports Courts" class="facility-editorial-img">
                 </div>
-                <div class="col-lg-6 p-4 p-xl-5 d-flex flex-column justify-content-between">
+                <div class="col-xl-6 p-4 p-xl-5 d-flex flex-column justify-content-between">
                   <div>
                     <span class="badge-rwa badge-maintenance mb-2">Zone 03 • Active Sports Wing</span>
                     <h3 class="fs-2 mb-3">Indoor Badminton Courts, Floodlit Tennis &amp; Billiards Lounge</h3>
@@ -495,10 +479,10 @@
           <div class="tab-pane fade" id="zone4-pane" role="tabpanel" aria-labelledby="zone4-tab">
             <div class="facility-editorial-row">
               <div class="row g-0">
-                <div class="col-lg-6">
-                  <img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1200&q=85" alt="Botanical Zen Gardens and Play Park" class="facility-editorial-img">
+                <div class="col-xl-6">
+                  <img src="https://images.unsplash.com/photo-1558904541-efa843a88f01?auto=format&fit=crop&w=1200&q=80" alt="Botanical Zen Gardens and Play Park" class="facility-editorial-img">
                 </div>
-                <div class="col-lg-6 p-4 p-xl-5 d-flex flex-column justify-content-between">
+                <div class="col-xl-6 p-4 p-xl-5 d-flex flex-column justify-content-between">
                   <div>
                     <span class="badge-rwa badge-guidelines mb-2">Zone 04 • Podium Greens &amp; Infrastructure</span>
                     <h3 class="fs-2 mb-3">Botanical Gardens, EPDM Play Park &amp; Subterranean EV Parking</h3>
@@ -550,9 +534,9 @@
           </div>
         </div>
 
-        <div class="row g-4">
+        <div class="row g-4 justify-content-center">
           <!-- Event Strip 1 -->
-          <div class="col-lg-6">
+          <div class="col-xl-6">
             <div class="p-4 rounded-3 bg-surface border h-100 d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3">
               <div class="d-flex align-items-start gap-3">
                 <div class="p-3 rounded text-center bg-navy text-white flex-shrink-0" style="min-width: 74px;">
@@ -571,7 +555,7 @@
           </div>
 
           <!-- Event Strip 2 -->
-          <div class="col-lg-6">
+          <div class="col-xl-6">
             <div class="p-4 rounded-3 bg-surface border h-100 d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3">
               <div class="d-flex align-items-start gap-3">
                 <div class="p-3 rounded text-center bg-navy text-white flex-shrink-0" style="min-width: 74px;">
@@ -590,7 +574,7 @@
           </div>
 
           <!-- Event Strip 3 -->
-          <div class="col-lg-6">
+          <div class="col-xl-6">
             <div class="p-4 rounded-3 bg-surface border h-100 d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3">
               <div class="d-flex align-items-start gap-3">
                 <div class="p-3 rounded text-center bg-navy text-white flex-shrink-0" style="min-width: 74px;">
@@ -609,7 +593,7 @@
           </div>
 
           <!-- Event Strip 4 -->
-          <div class="col-lg-6">
+          <div class="col-xl-6">
             <div class="p-4 rounded-3 bg-surface border h-100 d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3">
               <div class="d-flex align-items-start gap-3">
                 <div class="p-3 rounded text-center bg-navy text-white flex-shrink-0" style="min-width: 74px;">
@@ -636,7 +620,7 @@
     <section class="section-padding bg-surface-alt border-top">
       <div class="container">
         <div class="row align-items-center g-5">
-          <div class="col-lg-5">
+          <div class="col-xl-5">
             <div class="editorial-kicker">Open-Book RWA Stewardship</div>
             <h2 class="section-title">How Every Rupee of Maintenance Works for Our Community</h2>
             <p>
@@ -678,8 +662,8 @@
             </a>
           </div>
 
-          <div class="col-lg-7">
-            <div class="row g-4">
+          <div class="col-xl-7">
+            <div class="row g-4 justify-content-center">
               <div class="col-sm-6">
                 <div class="feature-pillar-card">
                   <div class="pillar-icon"><i class="bi bi-sun-fill"></i></div>
@@ -741,8 +725,8 @@
           <div class="d-flex align-items-center gap-3 mb-3">
             <div class="brand-crest">AC</div>
             <div>
-              <span class="brand-text-main text-white">The Aurelia Crest</span>
-              <span class="brand-text-sub text-white-50">Residents Welfare Association</span>
+              <span class="brand-text-main">The Aurelia Crest</span>
+              <span class="brand-text-sub">Residents Welfare Association</span>
             </div>
           </div>
           <p class="mb-3">
@@ -761,9 +745,9 @@
           <ul class="footer-links">
             <li><a href="index.html">Home 1 (Classic)</a></li>
             <li><a href="home-2.html">Home 2 (Editorial)</a></li>
+            <li><a href="about.html">About &amp; Committee</a></li>
             <li><a href="facilities.html">Facilities Showcase</a></li>
             <li><a href="events.html">Community Events</a></li>
-            <li><a href="about.html">About &amp; Committee</a></li>
             <li><a href="contact.html">Contact &amp; Enquiry</a></li>
           </ul>
         </div>
@@ -774,7 +758,7 @@
             <li><a href="#gazette-board">Notices &amp; Circulars</a></li>
             <li><a href="facilities.html#clubhouse">Clubhouse &amp; Banquet Hall</a></li>
             <li><a href="facilities.html#sports">Sports &amp; Pool Timings</a></li>
-            <li><a href="contact.html#enquiry-form">Maintenance Enquiry</a></li>
+            <li><a href="dashboard.html">Resident Dashboard</a></li>
             <li><a href="login.html">Resident Portal Login</a></li>
             <li><a href="signup.html">New Resident Registration</a></li>
           </ul>
@@ -786,12 +770,12 @@
             <i class="bi bi-geo-alt text-warning me-2"></i>Clubhouse Level G, The Aurelia Crest, Sector 42, Whitefield Boulevard, Bengaluru – 560066
           </p>
           <p class="small mb-2">
-            <i class="bi bi-telephone text-warning me-2"></i><a href="tel:+918041208810" class="text-white-50">+91 80 4120 8810</a>
+            <i class="bi bi-telephone text-warning me-2"></i><a href="tel:+918041208810" class="footer-contact-link">+91 80 4120 8810</a>
           </p>
           <p class="small mb-3">
-            <i class="bi bi-envelope text-warning me-2"></i><a href="mailto:helpdesk@aureliacrest-rwa.org" class="text-white-50">helpdesk@aureliacrest-rwa.org</a>
+            <i class="bi bi-envelope text-warning me-2"></i><a href="mailto:helpdesk@aureliacrest-rwa.org" class="footer-contact-link">helpdesk@aureliacrest-rwa.org</a>
           </p>
-          <a href="contact.html#map-section" class="btn-rwa-light-outline btn-sm-rwa">
+          <a href="contact.html#map-section" class="btn-rwa-outline btn-sm-rwa">
             <i class="bi bi-map"></i>
             <span>View Campus Map</span>
           </a>
@@ -801,9 +785,9 @@
       <div class="footer-bottom d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
         <div>© 2026 The Aurelia Crest Residents Welfare Association. All rights reserved. (Editable Commercial Template)</div>
         <div class="d-flex gap-3">
-          <a href="about.html#governance" class="text-white-50">Community Bylaws</a>
-          <a href="contact.html" class="text-white-50">Emergency Directory</a>
-          <a href="login.html" class="text-white-50">Resident Login</a>
+          <a href="about.html#governance">Community Bylaws</a>
+          <a href="contact.html">Emergency Directory</a>
+          <a href="dashboard.html">Resident Dashboard</a>
         </div>
       </div>
     </div>
