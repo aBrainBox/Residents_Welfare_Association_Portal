@@ -68,6 +68,12 @@
       </nav>
 
       <div class="pt-3 mt-3 border-top" style="border-color: rgba(255,255,255,0.12) !important;">
+        <div class="d-flex align-items-center gap-2 mb-3">
+          <button type="button" class="rtl-toggle-btn" data-rtl-toggle aria-label="Toggle RTL layout">RTL</button>
+          <button type="button" class="theme-toggle-btn" data-theme-toggle aria-label="Toggle color theme">
+            <i class="bi bi-moon-stars-fill"></i>
+          </button>
+        </div>
         <a href="login.html" class="dashboard-logout-btn">
           <i class="bi bi-box-arrow-left"></i>
           <span>Logout</span>
@@ -78,21 +84,21 @@
     <!-- Dashboard Main Content -->
     <div class="dashboard-main">
       <header class="dashboard-topbar">
-        <div class="d-flex align-items-center gap-3">
-          <button type="button" id="dashSidebarToggle" class="theme-toggle-btn d-xl-none" aria-label="Open dashboard menu">
-            <i class="bi bi-list fs-5"></i>
-          </button>
-          <div>
-            <h1 class="h4 mb-0" id="dashTopbarTitle">Resident Overview</h1>
-            <div class="small text-muted-rwa">Flat B-704 • Sample Resident Workspace</div>
-          </div>
+        <div>
+          <h1 class="h4 mb-0" id="dashTopbarTitle">Resident Overview</h1>
+          <div class="small text-muted-rwa">Flat B-704 • Sample Resident Workspace</div>
         </div>
 
         <div class="d-flex align-items-center gap-2">
-          <button type="button" class="rtl-toggle-btn" data-rtl-toggle aria-label="Toggle RTL layout">RTL</button>
-          <button type="button" class="theme-toggle-btn" data-theme-toggle aria-label="Toggle color theme">
-            <i class="bi bi-moon-stars-fill"></i>
+          <button type="button" id="dashSidebarToggle" class="theme-toggle-btn d-xl-none" aria-label="Open dashboard menu">
+            <i class="bi bi-list fs-5"></i>
           </button>
+          <div class="d-none d-xl-flex align-items-center gap-2">
+            <button type="button" class="rtl-toggle-btn" data-rtl-toggle aria-label="Toggle RTL layout">RTL</button>
+            <button type="button" class="theme-toggle-btn" data-theme-toggle aria-label="Toggle color theme">
+              <i class="bi bi-moon-stars-fill"></i>
+            </button>
+          </div>
         </div>
       </header>
 

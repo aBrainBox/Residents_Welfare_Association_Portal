@@ -73,28 +73,54 @@
     applyDir(document.documentElement.getAttribute("dir") || "ltr");
 
     document.querySelectorAll("[data-theme-toggle]").forEach((btn) => {
-      btn.addEventListener("click", function () {
+      btn.addEventListener("click", function (e) {
+        if (e) {
+          e.preventDefault();
+          e.stopPropagation();
+        }
         const current = document.documentElement.getAttribute("data-theme") || "light";
         const next = current === "dark" ? "light" : "dark";
         try {
           localStorage.setItem(THEME_STORAGE_KEY, next);
-        } catch (e) {
+        } catch (err) {
           // ignore
         }
+
+        // Prevent mobile navigation menu links from automatically closing on theme toggle
+        const mobileNav = document.getElementById("rwaMainNavbar");
+        const wasMobileNavOpen = mobileNav && mobileNav.classList.contains("show");
+
         applyTheme(next);
+
+        if (wasMobileNavOpen && mobileNav && !mobileNav.classList.contains("show")) {
+          mobileNav.classList.add("show");
+        }
       });
     });
 
     document.querySelectorAll("[data-rtl-toggle]").forEach((btn) => {
-      btn.addEventListener("click", function () {
+      btn.addEventListener("click", function (e) {
+        if (e) {
+          e.preventDefault();
+          e.stopPropagation();
+        }
         const current = document.documentElement.getAttribute("dir") || "ltr";
         const next = current === "rtl" ? "ltr" : "rtl";
         try {
           localStorage.setItem(DIR_STORAGE_KEY, next);
-        } catch (e) {
+        } catch (err) {
           // ignore
         }
+
+        // Prevent mobile navigation menu links from automatically closing on RTL toggle
+        const mobileNav = document.getElementById("rwaMainNavbar");
+        const wasMobileNavOpen = mobileNav && mobileNav.classList.contains("show");
+
         applyDir(next);
+
+        if (wasMobileNavOpen && mobileNav && !mobileNav.classList.contains("show")) {
+          mobileNav.classList.add("show");
+        }
       });
     });
 
